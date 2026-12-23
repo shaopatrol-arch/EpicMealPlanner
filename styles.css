@@ -6,3 +6,5 @@
 @media(max-width:360px){.settings{grid-template-columns:1fr}}
 
 .sparky-actions{align-items:stretch}.sparky-actions button,.sparky-actions a{min-height:44px}.batch{border:1px solid var(--line);padding:10px;margin:10px 0;border-radius:8px}.batch pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:13px}#imagePreview{width:100%;max-width:650px;height:auto;border:1px solid var(--line);display:block}#sparkyPanel details{margin:12px 0}@media(max-width:650px){.sparky-actions{display:flex;flex-direction:column}.sparky-actions a{display:flex;align-items:center}}
+
+#quantityDetails{margin:12px 0}#updateStatus{overflow-wrap:anywhere}

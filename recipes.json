@@ -1,0 +1,3309 @@
+[
+  {
+    "id": "R01",
+    "name": "Ground beef tacos",
+    "category": "Mexican & Tex-Mex",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "equipment": [
+      "Skillet",
+      "spatula",
+      "knife",
+      "cutting board",
+      "can opener"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "beef",
+        "quantity": 10.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "tortilla",
+        "quantity": 6.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "salsa",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "chili",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cumin",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cayenne",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Dice onion. Mix chili powder, cumin, garlic, salt and cayenne.",
+      "Heat oil in skillet over medium-high; cook onion 3 minutes. Add beef and crumble 7–9 minutes to 160°F; drain excess fat.",
+      "Add seasoning and 2 tbsp water; simmer 2 minutes. Warm tortillas in microwave 20–30 seconds.",
+      "Divide meat, cheese and salsa among six tortillas."
+    ],
+    "leftover_notes": "Store filling separately from tortillas; assemble fresh.",
+    "estimated_used_cost": 6.2,
+    "estimated_cost_per_serving": 3.1,
+    "estimated_empty_pantry_cost": 22.95,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R04",
+        "shared_ingredients": [
+          "beef",
+          "cheese",
+          "onion",
+          "salsa",
+          "tortilla"
+        ]
+      },
+      {
+        "recipe_id": "R03",
+        "shared_ingredients": [
+          "cheese",
+          "onion",
+          "salsa",
+          "tortilla"
+        ]
+      },
+      {
+        "recipe_id": "R05",
+        "shared_ingredients": [
+          "beef",
+          "cheese",
+          "onion",
+          "salsa"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "spatula",
+      "knife",
+      "can opener"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R02",
+    "name": "Chicken fajitas",
+    "category": "Mexican & Tex-Mex",
+    "servings": 2,
+    "prep_minutes": 12,
+    "cook_minutes": 15,
+    "equipment": [
+      "Skillet",
+      "tongs",
+      "knife",
+      "cutting board",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity": 12.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "tortilla",
+        "quantity": 6.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 2.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 4.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "pepper",
+        "quantity": 2.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "chili",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cumin",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cayenne",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Slice chicken and vegetables into strips; toss chicken with half the oil and seasoning.",
+      "Heat skillet medium-high. Cook chicken 6–8 minutes, turning, until 165°F; transfer to plate.",
+      "Add remaining oil, onions and peppers; cook 5–6 minutes until tender-crisp. Return chicken for 1 minute.",
+      "Warm tortillas 20–30 seconds; serve with cheese."
+    ],
+    "leftover_notes": "Keep tortillas separate; reheat filling in skillet.",
+    "estimated_used_cost": 6.99,
+    "estimated_cost_per_serving": 3.49,
+    "estimated_empty_pantry_cost": 25.0,
+    "product_note": "Check labels of packaged ingredients against exclusions.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R03",
+        "shared_ingredients": [
+          "cheese",
+          "chicken",
+          "onion",
+          "tortilla"
+        ]
+      },
+      {
+        "recipe_id": "R06",
+        "shared_ingredients": [
+          "cheese",
+          "chicken",
+          "onion",
+          "tortilla"
+        ]
+      },
+      {
+        "recipe_id": "R01",
+        "shared_ingredients": [
+          "cheese",
+          "onion",
+          "tortilla"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "knife",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R03",
+    "name": "Chicken quesadillas",
+    "category": "Mexican & Tex-Mex",
+    "servings": 2,
+    "prep_minutes": 8,
+    "cook_minutes": 15,
+    "equipment": [
+      "Skillet",
+      "spatula",
+      "knife",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity": 10.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "tortilla",
+        "quantity": 4.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 4.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 2.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "salsa",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "chili",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cumin",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Dice chicken and onion. Heat half the oil over medium-high; cook onion 2 minutes, then chicken 6–8 minutes to 165°F with seasonings.",
+      "Divide filling and cheese across four tortillas; fold each in half.",
+      "Heat remaining oil over medium. Cook folded tortillas in batches 2–3 minutes per side until golden and cheese melts.",
+      "Cut and serve with salsa."
+    ],
+    "leftover_notes": "Reheat in air fryer at 350°F for 3–5 minutes until 165°F.",
+    "estimated_used_cost": 4.98,
+    "estimated_cost_per_serving": 2.49,
+    "estimated_empty_pantry_cost": 24.2,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R01",
+        "shared_ingredients": [
+          "cheese",
+          "onion",
+          "salsa",
+          "tortilla"
+        ]
+      },
+      {
+        "recipe_id": "R02",
+        "shared_ingredients": [
+          "cheese",
+          "chicken",
+          "onion",
+          "tortilla"
+        ]
+      },
+      {
+        "recipe_id": "R06",
+        "shared_ingredients": [
+          "cheese",
+          "chicken",
+          "onion",
+          "tortilla"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "spatula",
+      "knife",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R04",
+    "name": "Beef burritos",
+    "category": "Mexican & Tex-Mex",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "equipment": [
+      "Skillet",
+      "saucepan",
+      "spatula",
+      "can opener"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "beef",
+        "quantity": 10.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "tortilla",
+        "quantity": 4.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "refried",
+        "quantity": 8.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "salsa",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "chili",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cumin",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Dice onion and cook in oil over medium-high 3 minutes; add beef and cook 7–9 minutes to 160°F.",
+      "Drain fat, add seasonings and 2 tbsp water; simmer 2 minutes.",
+      "Heat refried beans over low heat 4–5 minutes, stirring; warm tortillas 30 seconds.",
+      "Fill tortillas with beans, beef, cheese and salsa; fold sides in and roll tightly."
+    ],
+    "leftover_notes": "Refrigerate wrapped burritos; reheat to 165°F.",
+    "estimated_used_cost": 6.3,
+    "estimated_cost_per_serving": 3.15,
+    "estimated_empty_pantry_cost": 22.7,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R01",
+        "shared_ingredients": [
+          "beef",
+          "cheese",
+          "onion",
+          "salsa",
+          "tortilla"
+        ]
+      },
+      {
+        "recipe_id": "R03",
+        "shared_ingredients": [
+          "cheese",
+          "onion",
+          "salsa",
+          "tortilla"
+        ]
+      },
+      {
+        "recipe_id": "R05",
+        "shared_ingredients": [
+          "beef",
+          "cheese",
+          "onion",
+          "salsa"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "saucepan",
+      "spatula",
+      "can opener"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R05",
+    "name": "Loaded nachos",
+    "category": "Mexican & Tex-Mex",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "equipment": [
+      "Skillet",
+      "rimmed baking sheet",
+      "spatula",
+      "can opener"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "beef",
+        "quantity": 8.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "chips",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 4.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "beans",
+        "quantity": 7.5,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "salsa",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "sour",
+        "quantity": 2.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 2.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "chili",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cumin",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Heat oven to 400°F. Dice onion and brown beef with onion in skillet 7–9 minutes to 160°F.",
+      "Drain fat; stir in seasonings and 2 tbsp water for 2 minutes. Drain and rinse beans.",
+      "Spread chips on baking sheet; add beef, beans and cheese. Bake 5–7 minutes until melted.",
+      "Top with salsa and sour cream."
+    ],
+    "leftover_notes": "Save cooked beef and toppings separately; assemble second portion fresh to avoid soggy chips.",
+    "estimated_used_cost": 6.29,
+    "estimated_cost_per_serving": 3.14,
+    "estimated_empty_pantry_cost": 21.14,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R01",
+        "shared_ingredients": [
+          "beef",
+          "cheese",
+          "onion",
+          "salsa"
+        ]
+      },
+      {
+        "recipe_id": "R04",
+        "shared_ingredients": [
+          "beef",
+          "cheese",
+          "onion",
+          "salsa"
+        ]
+      },
+      {
+        "recipe_id": "R29",
+        "shared_ingredients": [
+          "beans",
+          "beef",
+          "cheese",
+          "onion"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "rimmed baking sheet",
+      "spatula",
+      "can opener"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R06",
+    "name": "Chicken enchiladas",
+    "category": "Mexican & Tex-Mex",
+    "servings": 2,
+    "prep_minutes": 15,
+    "cook_minutes": 35,
+    "equipment": [
+      "Skillet",
+      "baking dish",
+      "knife",
+      "can opener",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity": 12.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "tortilla",
+        "quantity": 6.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "ench",
+        "quantity": 10.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 4.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 2.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cumin",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Heat oven to 375°F. Dice chicken and onion; sauté in oil over medium-high 8–10 minutes until chicken reaches 165°F; season.",
+      "Spread 2 tbsp enchilada sauce in small baking dish. Fill tortillas with chicken and half the cheese; roll seam-side down.",
+      "Pour remaining sauce over rolls, top with remaining cheese.",
+      "Bake 20–25 minutes until bubbling; rest 5 minutes."
+    ],
+    "leftover_notes": "Refrigerate in covered container; reheat to 165°F.",
+    "estimated_used_cost": 6.6,
+    "estimated_cost_per_serving": 3.3,
+    "estimated_empty_pantry_cost": 21.88,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R02",
+        "shared_ingredients": [
+          "cheese",
+          "chicken",
+          "onion",
+          "tortilla"
+        ]
+      },
+      {
+        "recipe_id": "R03",
+        "shared_ingredients": [
+          "cheese",
+          "chicken",
+          "onion",
+          "tortilla"
+        ]
+      },
+      {
+        "recipe_id": "R01",
+        "shared_ingredients": [
+          "cheese",
+          "onion",
+          "tortilla"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "baking dish",
+      "knife",
+      "can opener",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R07",
+    "name": "Mexican chicken rice bowls",
+    "category": "Mexican & Tex-Mex",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 25,
+    "equipment": [
+      "Saucepan",
+      "skillet",
+      "knife",
+      "can opener",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity": 12.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "beans",
+        "quantity": 7.5,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "corn",
+        "quantity": 4.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 2.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "salsa",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "chili",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cumin",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Rinse rice; combine with 1½ cups water and half the salt. Bring to boil, cover and simmer low 15–18 minutes; rest 5 minutes.",
+      "Dice chicken. Heat oil medium-high, add chicken and seasonings; cook 7–9 minutes to 165°F.",
+      "Drain/rinse beans; add beans and corn to chicken with 2 tbsp water. Heat 3–4 minutes.",
+      "Divide rice, chicken mixture, cheese and salsa into bowls."
+    ],
+    "leftover_notes": "Cool rice promptly in shallow containers; refrigerate and reheat to 165°F.",
+    "estimated_used_cost": 5.29,
+    "estimated_cost_per_serving": 2.65,
+    "estimated_empty_pantry_cost": 24.89,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R08",
+        "shared_ingredients": [
+          "beans",
+          "cheese",
+          "chicken",
+          "corn"
+        ]
+      },
+      {
+        "recipe_id": "R03",
+        "shared_ingredients": [
+          "cheese",
+          "chicken",
+          "salsa"
+        ]
+      },
+      {
+        "recipe_id": "R30",
+        "shared_ingredients": [
+          "beans",
+          "chicken",
+          "corn"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "skillet",
+      "knife",
+      "can opener",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R08",
+    "name": "Chicken tortilla soup",
+    "category": "Mexican & Tex-Mex",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 30,
+    "equipment": [
+      "Stockpot",
+      "knife",
+      "can opener",
+      "ladle",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity": 10.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "broth",
+        "quantity": 24.0,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 14.5,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "beans",
+        "quantity": 7.5,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "corn",
+        "quantity": 4.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "chips",
+        "quantity": 2.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 2.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "chili",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cumin",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cayenne",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Dice onion; sauté in oil in stockpot over medium 4 minutes.",
+      "Add broth, tomatoes, seasoning and raw chicken cut into chunks. Simmer gently 12–15 minutes until chicken is 165°F.",
+      "Drain/rinse beans; add with corn and simmer 5 minutes. Break chicken into bite-size pieces.",
+      "Serve with chips and cheese on top."
+    ],
+    "leftover_notes": "Keep chips separate until serving.",
+    "estimated_used_cost": 6.77,
+    "estimated_cost_per_serving": 3.38,
+    "estimated_empty_pantry_cost": 28.35,
+    "product_note": "Check labels of packaged ingredients against exclusions.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R30",
+        "shared_ingredients": [
+          "beans",
+          "broth",
+          "chicken",
+          "corn",
+          "onion"
+        ]
+      },
+      {
+        "recipe_id": "R07",
+        "shared_ingredients": [
+          "beans",
+          "cheese",
+          "chicken",
+          "corn"
+        ]
+      },
+      {
+        "recipe_id": "R29",
+        "shared_ingredients": [
+          "beans",
+          "cheese",
+          "onion",
+          "tomato"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "Stockpot",
+      "knife",
+      "can opener",
+      "ladle",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R09",
+    "name": "Spaghetti with meat sauce",
+    "category": "Italian",
+    "servings": 2,
+    "prep_minutes": 8,
+    "cook_minutes": 25,
+    "equipment": [
+      "Stockpot",
+      "skillet",
+      "colander",
+      "spatula"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "beef",
+        "quantity": 10.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "spaghetti",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "sauce",
+        "quantity": 16.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "italian",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Bring 2 quarts water to boil; add half the salt and spaghetti; cook 9–11 minutes or package directions.",
+      "Dice onion and sauté in oil 3 minutes; add beef, cook 7–9 minutes to 160°F. Drain fat.",
+      "Add sauce, remaining salt and seasonings; simmer 10 minutes, stirring.",
+      "Drain pasta and divide with sauce."
+    ],
+    "leftover_notes": "Store sauce and pasta separately if practical.",
+    "estimated_used_cost": 5.62,
+    "estimated_cost_per_serving": 2.81,
+    "estimated_empty_pantry_cost": 17.58,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R11",
+        "shared_ingredients": [
+          "beef",
+          "sauce"
+        ]
+      },
+      {
+        "recipe_id": "R12",
+        "shared_ingredients": [
+          "onion",
+          "sauce"
+        ]
+      },
+      {
+        "recipe_id": "R15",
+        "shared_ingredients": [
+          "beef",
+          "onion"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "Stockpot",
+      "skillet",
+      "colander",
+      "spatula"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R10",
+    "name": "Chicken Alfredo",
+    "category": "Italian",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "equipment": [
+      "Stockpot",
+      "skillet",
+      "colander",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity": 12.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "spaghetti",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "alfredo",
+        "quantity": 12.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "broccoli",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "blackpep",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Boil spaghetti in salted water according to package, 9–11 minutes; add broccoli for last 3 minutes; drain.",
+      "Dice chicken and season with garlic and pepper. Heat oil medium-high; cook 7–9 minutes to 165°F.",
+      "Reduce heat to low; add Alfredo sauce and 2 tbsp water, stir 3 minutes until hot.",
+      "Toss chicken sauce with pasta and broccoli."
+    ],
+    "leftover_notes": "Reheat gently with a splash of water or milk to 165°F.",
+    "estimated_used_cost": 6.07,
+    "estimated_cost_per_serving": 3.04,
+    "estimated_empty_pantry_cost": 22.11,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R13",
+        "shared_ingredients": [
+          "broccoli",
+          "chicken",
+          "spaghetti"
+        ]
+      },
+      {
+        "recipe_id": "R25",
+        "shared_ingredients": [
+          "broccoli",
+          "chicken"
+        ]
+      },
+      {
+        "recipe_id": "R09",
+        "shared_ingredients": [
+          "spaghetti"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "Stockpot",
+      "skillet",
+      "colander",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R11",
+    "name": "Baked ziti (penne)",
+    "category": "Italian",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 35,
+    "equipment": [
+      "Stockpot",
+      "colander",
+      "skillet",
+      "baking dish"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "beef",
+        "quantity": 8.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "penne",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "sauce",
+        "quantity": 16.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "mozz",
+        "quantity": 4.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "italian",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Heat oven to 375°F. Boil penne in salted water 2 minutes less than package time; drain.",
+      "Brown beef in skillet 7–9 minutes to 160°F, drain, add sauce and seasoning; simmer 3 minutes.",
+      "Mix pasta with sauce and half mozzarella in small baking dish. Top with remaining cheese.",
+      "Bake 20–25 minutes until bubbling; rest 5 minutes."
+    ],
+    "leftover_notes": "Refrigerate promptly; reheat leftovers to 165°F. Best the next day.",
+    "estimated_used_cost": 5.62,
+    "estimated_cost_per_serving": 2.81,
+    "estimated_empty_pantry_cost": 14.05,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R09",
+        "shared_ingredients": [
+          "beef",
+          "sauce"
+        ]
+      },
+      {
+        "recipe_id": "R12",
+        "shared_ingredients": [
+          "penne",
+          "sauce"
+        ]
+      },
+      {
+        "recipe_id": "R15",
+        "shared_ingredients": [
+          "beef"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "Stockpot",
+      "colander",
+      "skillet",
+      "baking dish"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R12",
+    "name": "Italian sausage pasta",
+    "category": "Italian",
+    "servings": 2,
+    "prep_minutes": 8,
+    "cook_minutes": 25,
+    "equipment": [
+      "Stockpot",
+      "skillet",
+      "colander",
+      "spatula"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "sausage",
+        "quantity": 8.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "penne",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "sauce",
+        "quantity": 16.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "italian",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Boil penne in salted water 10–12 minutes or per package; drain.",
+      "Dice onion; crumble sausage into skillet over medium-high; cook with onion 8–10 minutes to 160°F; drain fat.",
+      "Add sauce and spices; simmer 10 minutes.",
+      "Toss with drained pasta."
+    ],
+    "leftover_notes": "Uses breakfast sausage with Italian seasoning as a low-cost adaptation.",
+    "estimated_used_cost": 3.92,
+    "estimated_cost_per_serving": 1.96,
+    "estimated_empty_pantry_cost": 11.58,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R09",
+        "shared_ingredients": [
+          "onion",
+          "sauce"
+        ]
+      },
+      {
+        "recipe_id": "R11",
+        "shared_ingredients": [
+          "penne",
+          "sauce"
+        ]
+      },
+      {
+        "recipe_id": "R15",
+        "shared_ingredients": [
+          "onion"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "Stockpot",
+      "skillet",
+      "colander",
+      "spatula"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R13",
+    "name": "Garlic butter pasta with chicken",
+    "category": "Italian",
+    "servings": 2,
+    "prep_minutes": 8,
+    "cook_minutes": 20,
+    "equipment": [
+      "Stockpot",
+      "skillet",
+      "colander",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity": 10.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "spaghetti",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 1.5,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "parm",
+        "quantity": 1.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "broccoli",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "blackpep",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Boil pasta in salted water per package; add broccoli for last 3 minutes. Reserve ¼ cup pasta water before draining.",
+      "Dice chicken; heat ½ oz butter in skillet medium heat. Cook chicken 7–9 minutes to 165°F.",
+      "Add remaining butter, garlic powder and pepper; stir 30 seconds, then add pasta, broccoli and reserved water.",
+      "Toss with Parmesan over low heat 1–2 minutes."
+    ],
+    "leftover_notes": "Reheat with splash of water.",
+    "estimated_used_cost": 4.29,
+    "estimated_cost_per_serving": 2.15,
+    "estimated_empty_pantry_cost": 21.09,
+    "product_note": "Check labels of packaged ingredients against exclusions.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R10",
+        "shared_ingredients": [
+          "broccoli",
+          "chicken",
+          "spaghetti"
+        ]
+      },
+      {
+        "recipe_id": "R25",
+        "shared_ingredients": [
+          "broccoli",
+          "chicken"
+        ]
+      },
+      {
+        "recipe_id": "R22",
+        "shared_ingredients": [
+          "butter",
+          "chicken"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "Stockpot",
+      "skillet",
+      "colander",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R14",
+    "name": "Classic cheeseburgers and oven fries",
+    "category": "American & diner",
+    "servings": 2,
+    "prep_minutes": 15,
+    "cook_minutes": 35,
+    "equipment": [
+      "Skillet",
+      "rimmed baking sheet",
+      "spatula",
+      "knife",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "beef",
+        "quantity": 12.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "bun",
+        "quantity": 2.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 2.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 16.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 3.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "blackpep",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "ketchup",
+        "quantity": 1.0,
+        "unit": "fl oz"
+      }
+    ],
+    "steps": [
+      "Heat oven to 425°F. Cut potatoes into ½-inch fries, toss with 2 tsp oil, garlic and half salt; bake 25–35 minutes, flip halfway.",
+      "Form beef into two patties, season with remaining salt and pepper.",
+      "Heat 1 tsp oil in skillet medium-high; cook burgers 4–6 minutes per side until 160°F; melt cheese on top for final minute.",
+      "Toast buns in skillet 1 minute; assemble with ketchup and serve fries."
+    ],
+    "leftover_notes": "Store cooked patties separately; crisp fries in air fryer, reheat to 165°F.",
+    "estimated_used_cost": 5.9,
+    "estimated_cost_per_serving": 2.95,
+    "estimated_empty_pantry_cost": 23.42,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R15",
+        "shared_ingredients": [
+          "beef",
+          "bun",
+          "ketchup"
+        ]
+      },
+      {
+        "recipe_id": "R17",
+        "shared_ingredients": [
+          "cheese",
+          "potato"
+        ]
+      },
+      {
+        "recipe_id": "R01",
+        "shared_ingredients": [
+          "beef",
+          "cheese"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "rimmed baking sheet",
+      "spatula",
+      "knife",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R15",
+    "name": "Sloppy Joes",
+    "category": "American & diner",
+    "servings": 2,
+    "prep_minutes": 8,
+    "cook_minutes": 20,
+    "equipment": [
+      "Skillet",
+      "spatula",
+      "knife"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "beef",
+        "quantity": 10.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "bun",
+        "quantity": 2.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "ketchup",
+        "quantity": 3.0,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 0.25,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "chili",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Dice onion; cook in oil over medium-high 3 minutes.",
+      "Add beef and cook 7–9 minutes to 160°F, breaking into small crumbles. Drain excess fat.",
+      "Stir in ketchup, sugar, seasonings and 2 tbsp water; simmer 5–7 minutes until thick.",
+      "Toast buns and spoon filling onto them."
+    ],
+    "leftover_notes": "Choose a ketchup acceptable to you; it commonly contains vinegar. Keep buns separate.",
+    "estimated_used_cost": 4.43,
+    "estimated_cost_per_serving": 2.21,
+    "estimated_empty_pantry_cost": 20.7,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R14",
+        "shared_ingredients": [
+          "beef",
+          "bun",
+          "ketchup"
+        ]
+      },
+      {
+        "recipe_id": "R09",
+        "shared_ingredients": [
+          "beef",
+          "onion"
+        ]
+      },
+      {
+        "recipe_id": "R23",
+        "shared_ingredients": [
+          "bun",
+          "onion"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "spatula",
+      "knife"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R16",
+    "name": "Chicken bacon ranch wraps",
+    "category": "American & diner",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "equipment": [
+      "Skillet",
+      "tongs",
+      "knife",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity": 10.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "bacon",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "tortilla",
+        "quantity": 4.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 2.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "lettuce",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "ranch",
+        "quantity": 2.0,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Cook bacon over medium heat 7–9 minutes until crisp; drain on paper towels.",
+      "Dice chicken and season with salt and garlic; cook in 1 tsp reserved bacon fat 7–9 minutes to 165°F.",
+      "Chop lettuce and crumble bacon. Warm tortillas 20–30 seconds.",
+      "Divide chicken, bacon, lettuce, cheese and ranch among tortillas; roll."
+    ],
+    "leftover_notes": "Store lettuce and tortillas separately; use ranch only if its ingredients are acceptable.",
+    "estimated_used_cost": 5.39,
+    "estimated_cost_per_serving": 2.7,
+    "estimated_empty_pantry_cost": 21.79,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R02",
+        "shared_ingredients": [
+          "cheese",
+          "chicken",
+          "tortilla"
+        ]
+      },
+      {
+        "recipe_id": "R03",
+        "shared_ingredients": [
+          "cheese",
+          "chicken",
+          "tortilla"
+        ]
+      },
+      {
+        "recipe_id": "R06",
+        "shared_ingredients": [
+          "cheese",
+          "chicken",
+          "tortilla"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "knife",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R17",
+    "name": "Loaded baked potatoes",
+    "category": "American & diner",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 55,
+    "equipment": [
+      "Oven",
+      "baking sheet",
+      "skillet",
+      "knife"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "potato",
+        "quantity": 24.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "bacon",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "sour",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "blackpep",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Heat oven to 425°F. Scrub potatoes, pierce with fork, rub with oil and salt.",
+      "Bake 45–55 minutes until easily pierced through the center.",
+      "Cook bacon in skillet 7–9 minutes until crisp; drain and crumble.",
+      "Split potatoes, fluff insides and top with cheese, sour cream, bacon and pepper."
+    ],
+    "leftover_notes": "Cool promptly; refrigerate potatoes without foil or toppings.",
+    "estimated_used_cost": 3.18,
+    "estimated_cost_per_serving": 1.59,
+    "estimated_empty_pantry_cost": 19.16,
+    "product_note": "Check labels of packaged ingredients against exclusions.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R14",
+        "shared_ingredients": [
+          "cheese",
+          "potato"
+        ]
+      },
+      {
+        "recipe_id": "R16",
+        "shared_ingredients": [
+          "bacon",
+          "cheese"
+        ]
+      },
+      {
+        "recipe_id": "R27",
+        "shared_ingredients": [
+          "cheese",
+          "potato"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "baking sheet",
+      "skillet",
+      "knife"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R18",
+    "name": "Salisbury steak with mashed potatoes",
+    "category": "Comfort food",
+    "servings": 2,
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "equipment": [
+      "Skillet",
+      "saucepan",
+      "potato masher or fork",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "beef",
+        "quantity": 12.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "breadcrumbs",
+        "quantity": 1.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "eggs",
+        "quantity": 1.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 4.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "beefbroth",
+        "quantity": 8.0,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "flour",
+        "quantity": 0.5,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 16.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 3.0,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 1.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "blackpep",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Peel or scrub potatoes, cube and boil in salted water 15–20 minutes until tender; drain and mash with milk and half butter.",
+      "Mix beef, crumbs, egg, half diced onion and seasonings. Shape two patties.",
+      "Heat oil medium-high; sear 4 minutes per side, then remove. Cook remaining onion 3 minutes; add remaining butter and flour, stir 1 minute.",
+      "Gradually stir in broth; return patties and simmer 6–10 minutes until 160°F. Serve with mash."
+    ],
+    "leftover_notes": "Refrigerate promptly; reheat leftovers to 165°F. Best the next day.",
+    "estimated_used_cost": 6.19,
+    "estimated_cost_per_serving": 3.1,
+    "estimated_empty_pantry_cost": 31.42,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R21",
+        "shared_ingredients": [
+          "butter",
+          "eggs",
+          "milk",
+          "potato"
+        ]
+      },
+      {
+        "recipe_id": "R20",
+        "shared_ingredients": [
+          "beef",
+          "beefbroth",
+          "onion"
+        ]
+      },
+      {
+        "recipe_id": "R29",
+        "shared_ingredients": [
+          "beef",
+          "beefbroth",
+          "onion"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "saucepan",
+      "potato masher or fork",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R19",
+    "name": "Chicken and rice skillet",
+    "category": "Comfort food",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 30,
+    "equipment": [
+      "Large lidded skillet or saucepan",
+      "knife",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity": 12.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "broth",
+        "quantity": 16.0,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "peas",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "blackpep",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Dice chicken and onion; heat oil in skillet medium-high, cook chicken and onion 5 minutes.",
+      "Add dry rice and stir 1 minute; add broth and seasoning. Bring to simmer.",
+      "Cover and cook low 15–18 minutes; add frozen peas and carrots for final 5 minutes.",
+      "Verify chicken reaches 165°F and rice is tender; rest covered 5 minutes. Add a splash of water if needed."
+    ],
+    "leftover_notes": "Cool rice promptly; reheat to 165°F.",
+    "estimated_used_cost": 5.09,
+    "estimated_cost_per_serving": 2.55,
+    "estimated_empty_pantry_cost": 23.25,
+    "product_note": "Check labels of packaged ingredients against exclusions.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R24",
+        "shared_ingredients": [
+          "chicken",
+          "onion",
+          "peas",
+          "rice"
+        ]
+      },
+      {
+        "recipe_id": "R22",
+        "shared_ingredients": [
+          "broth",
+          "chicken",
+          "onion",
+          "peas"
+        ]
+      },
+      {
+        "recipe_id": "R30",
+        "shared_ingredients": [
+          "broth",
+          "chicken",
+          "onion"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "Large lidded skillet or saucepan",
+      "knife",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R20",
+    "name": "Hamburger macaroni skillet",
+    "category": "Comfort food",
+    "servings": 2,
+    "prep_minutes": 8,
+    "cook_minutes": 25,
+    "equipment": [
+      "Large lidded skillet or saucepan",
+      "spatula",
+      "can opener"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "beef",
+        "quantity": 10.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "mac",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 14.5,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "beefbroth",
+        "quantity": 12.0,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "chili",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Dice onion and brown with beef over medium-high 7–9 minutes to 160°F; drain.",
+      "Add tomatoes with juice, broth, macaroni and seasonings; bring to simmer.",
+      "Cover and cook low 10–13 minutes, stirring every few minutes; add water if dry.",
+      "Once pasta is tender, remove from heat and stir in cheese."
+    ],
+    "leftover_notes": "Refrigerate promptly; reheat leftovers to 165°F. Best the next day.",
+    "estimated_used_cost": 6.54,
+    "estimated_cost_per_serving": 3.27,
+    "estimated_empty_pantry_cost": 16.04,
+    "product_note": "Check labels of packaged ingredients against exclusions.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R29",
+        "shared_ingredients": [
+          "beef",
+          "beefbroth",
+          "cheese",
+          "onion",
+          "tomato"
+        ]
+      },
+      {
+        "recipe_id": "R01",
+        "shared_ingredients": [
+          "beef",
+          "cheese",
+          "onion"
+        ]
+      },
+      {
+        "recipe_id": "R04",
+        "shared_ingredients": [
+          "beef",
+          "cheese",
+          "onion"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "Large lidded skillet or saucepan",
+      "spatula",
+      "can opener"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R21",
+    "name": "Country fried pork chops",
+    "category": "Comfort food",
+    "servings": 2,
+    "prep_minutes": 12,
+    "cook_minutes": 25,
+    "equipment": [
+      "Skillet",
+      "saucepan",
+      "tongs",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pork",
+        "quantity": 12.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "flour",
+        "quantity": 2.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "eggs",
+        "quantity": 1.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 12.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 16.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 4.0,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 1.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "blackpep",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Cube potatoes and boil 15–20 minutes. Drain and mash with butter, 3 fl oz milk and half salt.",
+      "Pat pork dry. Beat egg with remaining milk; mix flour with remaining seasonings. Dip chops in egg then flour.",
+      "Heat oil in skillet over medium to about 350°F; shallow-fry chops 4–6 minutes per side to 145°F; rest 3 minutes.",
+      "Drain on rack or paper towels; serve with potatoes."
+    ],
+    "leftover_notes": "Reheat chops in air fryer to 165°F; discard used frying oil safely.",
+    "estimated_used_cost": 4.8,
+    "estimated_cost_per_serving": 2.4,
+    "estimated_empty_pantry_cost": 25.67,
+    "product_note": "Check labels of packaged ingredients against exclusions.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R18",
+        "shared_ingredients": [
+          "butter",
+          "eggs",
+          "milk",
+          "potato"
+        ]
+      },
+      {
+        "recipe_id": "R28",
+        "shared_ingredients": [
+          "butter",
+          "eggs"
+        ]
+      },
+      {
+        "recipe_id": "R27",
+        "shared_ingredients": [
+          "eggs",
+          "potato"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "saucepan",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R22",
+    "name": "Chicken pot pie with biscuit topping",
+    "category": "Comfort food",
+    "servings": 2,
+    "prep_minutes": 12,
+    "cook_minutes": 35,
+    "equipment": [
+      "Skillet",
+      "baking dish",
+      "whisk",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity": 10.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "peas",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 1.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "flour",
+        "quantity": 1.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "broth",
+        "quantity": 8.0,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 4.0,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "biscuit",
+        "quantity": 4.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "blackpep",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Heat oven to 375°F. Dice chicken and onion; sauté in butter over medium 7–9 minutes until chicken reaches 165°F.",
+      "Stir in flour 1 minute. Slowly whisk in broth and milk; simmer 3–5 minutes until thick. Add frozen peas/carrots and spices; heat through.",
+      "Transfer to baking dish, top with four biscuits.",
+      "Bake 18–25 minutes until biscuits are cooked through (check package directions) and filling bubbles."
+    ],
+    "leftover_notes": "Refrigerate promptly; reheat leftovers to 165°F. Best the next day.",
+    "estimated_used_cost": 5.14,
+    "estimated_cost_per_serving": 2.57,
+    "estimated_empty_pantry_cost": 25.95,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R19",
+        "shared_ingredients": [
+          "broth",
+          "chicken",
+          "onion",
+          "peas"
+        ]
+      },
+      {
+        "recipe_id": "R24",
+        "shared_ingredients": [
+          "chicken",
+          "onion",
+          "peas"
+        ]
+      },
+      {
+        "recipe_id": "R30",
+        "shared_ingredients": [
+          "broth",
+          "chicken",
+          "onion"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "baking dish",
+      "whisk",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R23",
+    "name": "BBQ chicken sandwiches",
+    "category": "American & diner",
+    "servings": 2,
+    "prep_minutes": 8,
+    "cook_minutes": 25,
+    "equipment": [
+      "Skillet with lid",
+      "tongs",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity": 12.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "bun",
+        "quantity": 2.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "bbq",
+        "quantity": 3.0,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 2.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Season chicken; heat oil medium-high and sear 3 minutes per side.",
+      "Add sliced onion and ¼ cup water; cover, reduce to medium-low and simmer 10–15 minutes until chicken reaches 165°F.",
+      "Shred chicken with two forks, stir in BBQ sauce and simmer uncovered 3 minutes.",
+      "Toast buns and fill with chicken."
+    ],
+    "leftover_notes": "Use a BBQ sauce whose ingredients you tolerate; many contain vinegar.",
+    "estimated_used_cost": 3.96,
+    "estimated_cost_per_serving": 1.98,
+    "estimated_empty_pantry_cost": 19.0,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R15",
+        "shared_ingredients": [
+          "bun",
+          "onion"
+        ]
+      },
+      {
+        "recipe_id": "R02",
+        "shared_ingredients": [
+          "chicken",
+          "onion"
+        ]
+      },
+      {
+        "recipe_id": "R03",
+        "shared_ingredients": [
+          "chicken",
+          "onion"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "Skillet with lid",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R24",
+    "name": "Chicken fried rice",
+    "category": "Asian-inspired",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 25,
+    "equipment": [
+      "Saucepan",
+      "skillet",
+      "spatula",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity": 8.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 5.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "eggs",
+        "quantity": 2.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "peas",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 2.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "soy",
+        "quantity": 1.0,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 3.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Rinse rice; cook in 1¼ cups water, covered low 15–18 minutes; spread on plate briefly to release steam. If using leftover rice, keep refrigerated until cooking.",
+      "Dice chicken; heat 1 tsp oil medium-high and cook chicken 6–8 minutes to 165°F; set aside.",
+      "Add 1 tsp oil, scramble eggs 1–2 minutes; set aside. Add remaining oil and onion, peas/carrots; stir fry 3 minutes.",
+      "Add rice, chicken, eggs, soy and garlic; stir fry 3–4 minutes until hot throughout (165°F if reheating rice)."
+    ],
+    "leftover_notes": "Cool promptly; reheat once to 165°F.",
+    "estimated_used_cost": 3.63,
+    "estimated_cost_per_serving": 1.81,
+    "estimated_empty_pantry_cost": 21.72,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R19",
+        "shared_ingredients": [
+          "chicken",
+          "onion",
+          "peas",
+          "rice"
+        ]
+      },
+      {
+        "recipe_id": "R25",
+        "shared_ingredients": [
+          "chicken",
+          "rice",
+          "soy"
+        ]
+      },
+      {
+        "recipe_id": "R26",
+        "shared_ingredients": [
+          "onion",
+          "rice",
+          "soy"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "skillet",
+      "spatula",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R25",
+    "name": "Chicken teriyaki rice bowls",
+    "category": "Asian-inspired",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 25,
+    "equipment": [
+      "Saucepan",
+      "skillet",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity": 12.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "broccoli",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "soy",
+        "quantity": 1.5,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 0.5,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "flour",
+        "quantity": 0.25,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 2.0,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Rinse rice and simmer covered in 1½ cups water 15–18 minutes; rest 5 minutes.",
+      "Whisk soy sauce, sugar, garlic, flour and ¼ cup cold water. Dice chicken.",
+      "Heat oil medium-high; cook chicken 7–9 minutes to 165°F. Add broccoli and 2 tbsp water; cover 3 minutes.",
+      "Stir sauce again, pour in and simmer 2–3 minutes until thick; serve over rice."
+    ],
+    "leftover_notes": "Cool rice promptly; reheat to 165°F.",
+    "estimated_used_cost": 4.25,
+    "estimated_cost_per_serving": 2.12,
+    "estimated_empty_pantry_cost": 23.22,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R24",
+        "shared_ingredients": [
+          "chicken",
+          "rice",
+          "soy"
+        ]
+      },
+      {
+        "recipe_id": "R10",
+        "shared_ingredients": [
+          "broccoli",
+          "chicken"
+        ]
+      },
+      {
+        "recipe_id": "R13",
+        "shared_ingredients": [
+          "broccoli",
+          "chicken"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "skillet",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R26",
+    "name": "Pepper steak (ground beef adaptation)",
+    "category": "Asian-inspired",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 25,
+    "equipment": [
+      "Saucepan",
+      "skillet",
+      "spatula"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "beef",
+        "quantity": 10.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "pepper",
+        "quantity": 2.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "soy",
+        "quantity": 1.5,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "flour",
+        "quantity": 0.25,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 0.25,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 2.0,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Rinse rice and cook covered in 1½ cups water 15–18 minutes; rest 5 minutes.",
+      "Slice peppers and onion. Brown beef in skillet over medium-high 7–9 minutes to 160°F; drain.",
+      "Add oil and vegetables; stir-fry 4–5 minutes until crisp-tender.",
+      "Whisk soy, flour, sugar, garlic and ¼ cup water; add to skillet, simmer 2–3 minutes and serve over rice."
+    ],
+    "leftover_notes": "Budget version uses ground beef instead of steak strips.",
+    "estimated_used_cost": 6.13,
+    "estimated_cost_per_serving": 3.07,
+    "estimated_empty_pantry_cost": 22.77,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R24",
+        "shared_ingredients": [
+          "onion",
+          "rice",
+          "soy"
+        ]
+      },
+      {
+        "recipe_id": "R09",
+        "shared_ingredients": [
+          "beef",
+          "onion"
+        ]
+      },
+      {
+        "recipe_id": "R15",
+        "shared_ingredients": [
+          "beef",
+          "onion"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "skillet",
+      "spatula"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R27",
+    "name": "Breakfast burritos",
+    "category": "Breakfast",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "equipment": [
+      "Skillet",
+      "spatula",
+      "knife"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "eggs",
+        "quantity": 4.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "sausage",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "tortilla",
+        "quantity": 4.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 8.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "blackpep",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salsa",
+        "quantity": 2.0,
+        "unit": "oz"
+      }
+    ],
+    "steps": [
+      "Dice potato small; microwave with 1 tbsp water covered loosely 3–4 minutes, drain.",
+      "Heat oil medium-high; crisp potato 5–7 minutes, season. Transfer to plate.",
+      "Brown crumbled sausage 7–9 minutes to 160°F; drain. Beat eggs, add to skillet on medium-low and scramble 2–3 minutes until set.",
+      "Fill warmed tortillas with sausage, eggs, potato, cheese and salsa; roll."
+    ],
+    "leftover_notes": "Reheat refrigerated burritos to 165°F.",
+    "estimated_used_cost": 4.18,
+    "estimated_cost_per_serving": 2.09,
+    "estimated_empty_pantry_cost": 22.92,
+    "product_note": "Check packaged ingredient labels against exclusions; vinegar may be present in some sauces. Use only versions you tolerate.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R01",
+        "shared_ingredients": [
+          "cheese",
+          "salsa",
+          "tortilla"
+        ]
+      },
+      {
+        "recipe_id": "R03",
+        "shared_ingredients": [
+          "cheese",
+          "salsa",
+          "tortilla"
+        ]
+      },
+      {
+        "recipe_id": "R04",
+        "shared_ingredients": [
+          "cheese",
+          "salsa",
+          "tortilla"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "spatula",
+      "knife"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R28",
+    "name": "Sausage and eggs with toast",
+    "category": "Breakfast",
+    "servings": 2,
+    "prep_minutes": 5,
+    "cook_minutes": 15,
+    "equipment": [
+      "Skillet",
+      "spatula",
+      "toaster"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "sausage",
+        "quantity": 6.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "eggs",
+        "quantity": 4.0,
+        "unit": "each"
+      },
+      {
+        "ingredient_id": "bread",
+        "quantity": 4.0,
+        "unit": "slice"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 0.5,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "blackpep",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Shape sausage into four small patties; cook medium heat 4–6 minutes each side until 160°F.",
+      "Drain fat; melt half butter in skillet medium-low. Beat eggs with seasoning and stir 2–4 minutes until set.",
+      "Toast bread and spread remaining butter; serve with sausage and eggs."
+    ],
+    "leftover_notes": "Best fresh; refrigerate cooked sausage promptly for second serving.",
+    "estimated_used_cost": 2.47,
+    "estimated_cost_per_serving": 1.23,
+    "estimated_empty_pantry_cost": 13.72,
+    "product_note": "Check labels of packaged ingredients against exclusions.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R21",
+        "shared_ingredients": [
+          "butter",
+          "eggs"
+        ]
+      },
+      {
+        "recipe_id": "R27",
+        "shared_ingredients": [
+          "eggs",
+          "sausage"
+        ]
+      },
+      {
+        "recipe_id": "R18",
+        "shared_ingredients": [
+          "butter",
+          "eggs"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "spatula",
+      "toaster"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R29",
+    "name": "Classic beef chili",
+    "category": "Soups & one-pot",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 40,
+    "equipment": [
+      "Stockpot",
+      "spatula",
+      "can opener",
+      "ladle"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "beef",
+        "quantity": 10.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "beans",
+        "quantity": 15.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 14.5,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 4.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "beefbroth",
+        "quantity": 8.0,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "chili",
+        "quantity": 3.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cumin",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cayenne",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 2.0,
+        "unit": "oz"
+      }
+    ],
+    "steps": [
+      "Dice onion; sauté in oil over medium-high 3 minutes. Add beef, cook 7–9 minutes to 160°F; drain.",
+      "Stir in spices for 30 seconds. Add tomatoes, drained/rinsed beans and broth.",
+      "Bring to simmer, reduce heat and cook uncovered 25–30 minutes, stirring occasionally.",
+      "Divide and top with cheese. Add water if too thick."
+    ],
+    "leftover_notes": "Refrigerate promptly; reheat leftovers to 165°F. Best the next day.",
+    "estimated_used_cost": 6.74,
+    "estimated_cost_per_serving": 3.37,
+    "estimated_empty_pantry_cost": 22.1,
+    "product_note": "Check labels of packaged ingredients against exclusions.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R20",
+        "shared_ingredients": [
+          "beef",
+          "beefbroth",
+          "cheese",
+          "onion",
+          "tomato"
+        ]
+      },
+      {
+        "recipe_id": "R05",
+        "shared_ingredients": [
+          "beans",
+          "beef",
+          "cheese",
+          "onion"
+        ]
+      },
+      {
+        "recipe_id": "R08",
+        "shared_ingredients": [
+          "beans",
+          "cheese",
+          "onion",
+          "tomato"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "Stockpot",
+      "spatula",
+      "can opener",
+      "ladle"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R30",
+    "name": "White chicken chili",
+    "category": "Soups & one-pot",
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 30,
+    "equipment": [
+      "Stockpot",
+      "knife",
+      "ladle",
+      "can opener",
+      "thermometer"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "chicken",
+        "quantity": 12.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "beans",
+        "quantity": 15.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "broth",
+        "quantity": 24.0,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "corn",
+        "quantity": 4.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "sour",
+        "quantity": 3.0,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "oil",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cumin",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "chili",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cayenne",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Dice onion; sauté in oil over medium 4 minutes. Add chicken chunks, broth and spices.",
+      "Simmer 12–15 minutes until chicken reaches 165°F. Shred with forks.",
+      "Drain/rinse beans and add with corn; simmer 5 minutes.",
+      "Remove from heat; stir in sour cream."
+    ],
+    "leftover_notes": "Budget adaptation uses black beans; substitute white beans at similar price if available. Reheat gently to 165°F.",
+    "estimated_used_cost": 6.24,
+    "estimated_cost_per_serving": 3.12,
+    "estimated_empty_pantry_cost": 24.92,
+    "product_note": "Check labels of packaged ingredients against exclusions.",
+    "ingredient_overlap": [
+      {
+        "recipe_id": "R08",
+        "shared_ingredients": [
+          "beans",
+          "broth",
+          "chicken",
+          "corn",
+          "onion"
+        ]
+      },
+      {
+        "recipe_id": "R19",
+        "shared_ingredients": [
+          "broth",
+          "chicken",
+          "onion"
+        ]
+      },
+      {
+        "recipe_id": "R07",
+        "shared_ingredients": [
+          "beans",
+          "chicken",
+          "corn"
+        ]
+      }
+    ],
+    "equipment_to_confirm": [
+      "Stockpot",
+      "knife",
+      "ladle",
+      "can opener",
+      "thermometer"
+    ],
+    "equipment_note": "Confirm missing tools before cooking. Equipment list highlights major items; ordinary cutlery and plates assumed."
+  },
+  {
+    "id": "R31",
+    "name": "Bean and cheese burritos",
+    "category": "Mexican & Tex-Mex",
+    "servings": 2,
+    "prep_minutes": 5,
+    "cook_minutes": 12,
+    "equipment": [
+      "Saucepan",
+      "Skillet",
+      "spatula",
+      "can opener"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "refried",
+        "quantity": 15,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 4,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "tortilla",
+        "quantity": 4,
+        "unit": "each"
+      }
+    ],
+    "steps": [
+      "Heat refried beans in a saucepan over medium-low heat for 5–7 minutes, stirring.",
+      "Warm tortillas in a dry skillet over medium heat, 15–30 seconds each. Divide beans and cheese among tortillas. Fold and roll.",
+      "Toast seam-side down in a dry skillet over medium heat for 2 minutes per side, until heated through and lightly browned."
+    ],
+    "leftover_notes": "Refrigerate promptly; reheat leftovers to 165°F.",
+    "product_note": "Verify packaged ingredients against food preferences; keep hot seasonings separate for children."
+  },
+  {
+    "id": "R32",
+    "name": "Spaghetti with marinara",
+    "category": "Italian",
+    "servings": 2,
+    "prep_minutes": 3,
+    "cook_minutes": 15,
+    "equipment": [
+      "Saucepan",
+      "colander"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "spaghetti",
+        "quantity": 8,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "sauce",
+        "quantity": 16,
+        "unit": "oz"
+      }
+    ],
+    "steps": [
+      "Boil water in a saucepan and cook spaghetti according to package directions, usually 9–11 minutes.",
+      "Heat marinara in a saucepan over medium-low heat for 5–8 minutes, stirring occasionally.",
+      "Drain pasta and toss with sauce. Serve hot."
+    ],
+    "leftover_notes": "Refrigerate promptly; reheat leftovers to 165°F.",
+    "product_note": "Verify packaged ingredients against food preferences; keep hot seasonings separate for children."
+  },
+  {
+    "id": "R33",
+    "name": "Grilled cheese sandwiches and tomato soup",
+    "category": "American & diner",
+    "servings": 2,
+    "prep_minutes": 5,
+    "cook_minutes": 12,
+    "equipment": [
+      "Saucepan",
+      "Skillet",
+      "spatula",
+      "can opener",
+      "immersion blender"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "bread",
+        "quantity": 4,
+        "unit": "slice"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 4,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 0.5,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 14.5,
+        "unit": "oz"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 8,
+        "unit": "fl oz"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Blend canned tomatoes until smooth with immersion blender in a saucepan. Add milk and salt; heat gently over medium-low for 8–10 minutes without boiling.",
+      "Butter the outer faces of the bread, sandwich cheese between slices, and cook over medium-low in skillet for 3–4 minutes per side, until cheese melts and bread is golden.",
+      "Serve the sandwiches with the hot soup."
+    ],
+    "leftover_notes": "Refrigerate promptly; reheat leftovers to 165°F.",
+    "product_note": "Verify packaged ingredients against food preferences; keep hot seasonings separate for children."
+  }
+]

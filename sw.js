@@ -1,4 +1,4 @@
-const CACHE='epicmealplanner-v3.2.1-purple';
+const CACHE='epicmealplanner-v3.3.0-purple';
 const FILES=['./','./index.html','./styles.css','./app.js','./recipes.json','./ingredients.json','./manifest.json','./icon-192.png','./icon-512.png','./banner.webp','./favicon.ico'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(path=>new Request(path,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('epicmealplanner-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

@@ -7,7 +7,14 @@
     "package_price": 5.5,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Ground%20beef"
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20ground%20beef%2C%201%20lb",
+    "retail": {
+      "search_name": "Fresh ground beef",
+      "classification": "meat",
+      "preferred_size": "1 lb",
+      "purchase_unit": "package",
+      "baseline_package_qty": 16
+    }
   },
   "chicken": {
     "id": "chicken",
@@ -17,7 +24,14 @@
     "package_price": 8.0,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Boneless%20skinless%20chicken%20breast"
+    "walmart_search": "https://www.walmart.com/search?q=Boneless%20skinless%20chicken%20breast%2C%202%20lb",
+    "retail": {
+      "search_name": "Boneless skinless chicken breast",
+      "classification": "meat",
+      "preferred_size": "2 lb",
+      "purchase_unit": "package",
+      "baseline_package_qty": 32
+    }
   },
   "sausage": {
     "id": "sausage",
@@ -27,7 +41,14 @@
     "package_price": 3.5,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Breakfast%20sausage"
+    "walmart_search": "https://www.walmart.com/search?q=Pork%20breakfast%20sausage%20roll%2C%2016%20oz",
+    "retail": {
+      "search_name": "Pork breakfast sausage roll",
+      "classification": "meat",
+      "preferred_size": "16 oz",
+      "purchase_unit": "roll",
+      "baseline_package_qty": 16
+    }
   },
   "pork": {
     "id": "pork",
@@ -37,7 +58,14 @@
     "package_price": 4.5,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Boneless%20pork%20chops"
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20boneless%20pork%20chops%2C%201%20lb",
+    "retail": {
+      "search_name": "Fresh boneless pork chops",
+      "classification": "meat",
+      "preferred_size": "1 lb",
+      "purchase_unit": "package",
+      "baseline_package_qty": 16
+    }
   },
   "bacon": {
     "id": "bacon",
@@ -47,7 +75,14 @@
     "package_price": 3.94,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/cp/everyday-food-essentials/7932024",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Bacon"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20pork%20bacon%2C%2012%20oz",
+    "retail": {
+      "search_name": "Great Value pork bacon",
+      "classification": "meat",
+      "preferred_size": "12 oz",
+      "purchase_unit": "package",
+      "baseline_package_qty": 12
+    }
   },
   "eggs": {
     "id": "eggs",
@@ -57,7 +92,14 @@
     "package_price": 1.97,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/cp/everyday-food-essentials/7932024",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Large%20eggs"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20large%20eggs%2C%2012%20count",
+    "retail": {
+      "search_name": "Great Value large eggs",
+      "classification": "packaged",
+      "preferred_size": "12 count",
+      "purchase_unit": "carton",
+      "baseline_package_qty": 12
+    }
   },
   "tortilla": {
     "id": "tortilla",
@@ -67,7 +109,14 @@
     "package_price": 1.98,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/shop/food/mexican-night",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Flour%20tortillas"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20soft%20taco%20flour%20tortillas%2C%2010%20count",
+    "retail": {
+      "search_name": "Great Value soft taco flour tortillas",
+      "classification": "packaged",
+      "preferred_size": "10 count",
+      "purchase_unit": "package",
+      "baseline_package_qty": 10
+    }
   },
   "cheese": {
     "id": "cheese",
@@ -77,7 +126,14 @@
     "package_price": 1.97,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/shop/food/mexican-night",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Mexican%20blend%20shredded%20cheese"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20shredded%20Mexican%20blend%20cheese%2C%208%20oz",
+    "retail": {
+      "search_name": "Great Value shredded Mexican blend cheese",
+      "classification": "packaged",
+      "preferred_size": "8 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 8
+    }
   },
   "mozz": {
     "id": "mozz",
@@ -87,7 +143,14 @@
     "package_price": 1.97,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/browse/food/great-value-fresh-in-store-only-/976759_9834661_9659111",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Shredded%20mozzarella"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20shredded%20mozzarella%20cheese%2C%208%20oz",
+    "retail": {
+      "search_name": "Great Value shredded mozzarella cheese",
+      "classification": "packaged",
+      "preferred_size": "8 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 8
+    }
   },
   "parm": {
     "id": "parm",
@@ -97,7 +160,14 @@
     "package_price": 3.0,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Grated%20Parmesan"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20grated%20Parmesan%20cheese%2C%208%20oz",
+    "retail": {
+      "search_name": "Great Value grated Parmesan cheese",
+      "classification": "packaged",
+      "preferred_size": "8 oz",
+      "purchase_unit": "container",
+      "baseline_package_qty": 8
+    }
   },
   "milk": {
     "id": "milk",
@@ -107,7 +177,14 @@
     "package_price": 2.25,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%202%25%20milk"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%202%25%20milk%2C%20half%20gallon",
+    "retail": {
+      "search_name": "Great Value 2% milk",
+      "classification": "packaged",
+      "preferred_size": "half gallon",
+      "purchase_unit": "jug",
+      "baseline_package_qty": 64
+    }
   },
   "butter": {
     "id": "butter",
@@ -117,7 +194,14 @@
     "package_price": 2.48,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/browse/from-our-brands/great-value-food/976759_7128585_9834661",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Butter"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20butter%2C%2016%20oz",
+    "retail": {
+      "search_name": "Great Value butter",
+      "classification": "packaged",
+      "preferred_size": "16 oz",
+      "purchase_unit": "box",
+      "baseline_package_qty": 16
+    }
   },
   "sour": {
     "id": "sour",
@@ -127,7 +211,14 @@
     "package_price": 2.0,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Sour%20cream"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20sour%20cream%2C%2016%20oz",
+    "retail": {
+      "search_name": "Great Value sour cream",
+      "classification": "packaged",
+      "preferred_size": "16 oz",
+      "purchase_unit": "tub",
+      "baseline_package_qty": 16
+    }
   },
   "onion": {
     "id": "onion",
@@ -137,7 +228,14 @@
     "package_price": 1.5,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Yellow%20onion"
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20yellow%20onions",
+    "retail": {
+      "search_name": "Fresh yellow onions",
+      "classification": "produce",
+      "preferred_size": "",
+      "purchase_unit": "lb",
+      "baseline_package_qty": 16
+    }
   },
   "pepper": {
     "id": "pepper",
@@ -147,7 +245,14 @@
     "package_price": 0.9,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Bell%20pepper"
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20bell%20peppers",
+    "retail": {
+      "search_name": "Fresh bell peppers",
+      "classification": "produce",
+      "preferred_size": "",
+      "purchase_unit": "each",
+      "baseline_package_qty": 1
+    }
   },
   "potato": {
     "id": "potato",
@@ -157,7 +262,14 @@
     "package_price": 3.5,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Russet%20potatoes"
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20russet%20potatoes%2C%205%20lb%20bag",
+    "retail": {
+      "search_name": "Fresh russet potatoes",
+      "classification": "produce",
+      "preferred_size": "5 lb bag",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 80
+    }
   },
   "lettuce": {
     "id": "lettuce",
@@ -167,7 +279,14 @@
     "package_price": 1.9,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Iceberg%20lettuce"
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20iceberg%20lettuce",
+    "retail": {
+      "search_name": "Fresh iceberg lettuce",
+      "classification": "produce",
+      "preferred_size": "",
+      "purchase_unit": "head",
+      "baseline_package_qty": 16
+    }
   },
   "carrot": {
     "id": "carrot",
@@ -177,7 +296,14 @@
     "package_price": 1.1,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Carrots"
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20whole%20carrots%2C%201%20lb%20bag",
+    "retail": {
+      "search_name": "Fresh whole carrots",
+      "classification": "produce",
+      "preferred_size": "1 lb bag",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 16
+    }
   },
   "broccoli": {
     "id": "broccoli",
@@ -187,7 +313,14 @@
     "package_price": 1.25,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Frozen%20broccoli%20florets"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20frozen%20broccoli%20florets%2C%2012%20oz",
+    "retail": {
+      "search_name": "Great Value frozen broccoli florets",
+      "classification": "frozen",
+      "preferred_size": "12 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 12
+    }
   },
   "corn": {
     "id": "corn",
@@ -197,7 +330,14 @@
     "package_price": 1.25,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Frozen%20corn"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20frozen%20sweet%20corn%2C%2012%20oz",
+    "retail": {
+      "search_name": "Great Value frozen sweet corn",
+      "classification": "frozen",
+      "preferred_size": "12 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 12
+    }
   },
   "peas": {
     "id": "peas",
@@ -207,7 +347,14 @@
     "package_price": 1.25,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Frozen%20peas%20and%20carrots"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20frozen%20peas%20and%20carrots%2C%2012%20oz",
+    "retail": {
+      "search_name": "Great Value frozen peas and carrots",
+      "classification": "frozen",
+      "preferred_size": "12 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 12
+    }
   },
   "rice": {
     "id": "rice",
@@ -217,7 +364,14 @@
     "package_price": 2.0,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Long%20grain%20white%20rice"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20long%20grain%20white%20rice%2C%202%20lb",
+    "retail": {
+      "search_name": "Great Value long grain white rice",
+      "classification": "packaged",
+      "preferred_size": "2 lb",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 32
+    }
   },
   "spaghetti": {
     "id": "spaghetti",
@@ -227,7 +381,14 @@
     "package_price": 1.36,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/browse/food/chic-home/976759/browse/",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Dry%20spaghetti"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20spaghetti%20pasta%2C%2016%20oz",
+    "retail": {
+      "search_name": "Great Value spaghetti pasta",
+      "classification": "packaged",
+      "preferred_size": "16 oz",
+      "purchase_unit": "box",
+      "baseline_package_qty": 16
+    }
   },
   "penne": {
     "id": "penne",
@@ -237,7 +398,14 @@
     "package_price": 1.36,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Dry%20penne"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20penne%20pasta%2C%2016%20oz",
+    "retail": {
+      "search_name": "Great Value penne pasta",
+      "classification": "packaged",
+      "preferred_size": "16 oz",
+      "purchase_unit": "box",
+      "baseline_package_qty": 16
+    }
   },
   "mac": {
     "id": "mac",
@@ -247,7 +415,14 @@
     "package_price": 1.36,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Dry%20elbow%20macaroni"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20elbow%20macaroni%2C%2016%20oz",
+    "retail": {
+      "search_name": "Great Value elbow macaroni",
+      "classification": "packaged",
+      "preferred_size": "16 oz",
+      "purchase_unit": "box",
+      "baseline_package_qty": 16
+    }
   },
   "noodle": {
     "id": "noodle",
@@ -257,7 +432,14 @@
     "package_price": 1.7,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Dry%20egg%20noodles"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20egg%20noodles%2C%2012%20oz",
+    "retail": {
+      "search_name": "Great Value egg noodles",
+      "classification": "packaged",
+      "preferred_size": "12 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 12
+    }
   },
   "bread": {
     "id": "bread",
@@ -267,7 +449,14 @@
     "package_price": 2.02,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/cp/everyday-food-essentials/7932024",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Sandwich%20bread"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20white%20sandwich%20bread%2C%2020%20oz",
+    "retail": {
+      "search_name": "Great Value white sandwich bread",
+      "classification": "bakery",
+      "preferred_size": "20 oz",
+      "purchase_unit": "loaf",
+      "baseline_package_qty": 20
+    }
   },
   "bun": {
     "id": "bun",
@@ -277,7 +466,14 @@
     "package_price": 1.75,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Hamburger%20buns"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20hamburger%20buns%2C%208%20count",
+    "retail": {
+      "search_name": "Great Value hamburger buns",
+      "classification": "bakery",
+      "preferred_size": "8 count",
+      "purchase_unit": "package",
+      "baseline_package_qty": 8
+    }
   },
   "chips": {
     "id": "chips",
@@ -287,7 +483,14 @@
     "package_price": 2.5,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Tortilla%20chips"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20tortilla%20chips%2C%2013%20oz",
+    "retail": {
+      "search_name": "Great Value tortilla chips",
+      "classification": "packaged",
+      "preferred_size": "13 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 13
+    }
   },
   "beans": {
     "id": "beans",
@@ -297,7 +500,14 @@
     "package_price": 0.92,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/cp/everyday-food-essentials/7932024",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Canned%20black%20beans%2C%20net%20weight"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20canned%20black%20beans%2C%2015%20oz",
+    "retail": {
+      "search_name": "Great Value canned black beans",
+      "classification": "canned",
+      "preferred_size": "15 oz",
+      "purchase_unit": "can",
+      "baseline_package_qty": 15
+    }
   },
   "refried": {
     "id": "refried",
@@ -307,7 +517,14 @@
     "package_price": 1.0,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/browse/food/great-value/976759_976794_3338831_7676332",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Refried%20beans"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20canned%20refried%20beans%2C%2016%20oz",
+    "retail": {
+      "search_name": "Great Value canned refried beans",
+      "classification": "canned",
+      "preferred_size": "16 oz",
+      "purchase_unit": "can",
+      "baseline_package_qty": 16
+    }
   },
   "tomato": {
     "id": "tomato",
@@ -317,7 +534,14 @@
     "package_price": 0.96,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/cp/grocery/976759",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Canned%20diced%20tomatoes%2C%20net%20weight"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20canned%20diced%20tomatoes%2C%2014.5%20oz",
+    "retail": {
+      "search_name": "Great Value canned diced tomatoes",
+      "classification": "canned",
+      "preferred_size": "14.5 oz",
+      "purchase_unit": "can",
+      "baseline_package_qty": 14.5
+    }
   },
   "sauce": {
     "id": "sauce",
@@ -327,7 +551,14 @@
     "package_price": 1.97,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/cp/everyday-food-essentials/7932024",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Tomato%20basil%20garlic%20pasta%20sauce"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20tomato%20basil%20garlic%20pasta%20sauce%2C%2024%20oz",
+    "retail": {
+      "search_name": "Great Value tomato basil garlic pasta sauce",
+      "classification": "packaged",
+      "preferred_size": "24 oz",
+      "purchase_unit": "jar",
+      "baseline_package_qty": 24
+    }
   },
   "alfredo": {
     "id": "alfredo",
@@ -337,7 +568,14 @@
     "package_price": 2.5,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Jarred%20Alfredo%20sauce"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Alfredo%20pasta%20sauce%2C%2016%20oz",
+    "retail": {
+      "search_name": "Great Value Alfredo pasta sauce",
+      "classification": "packaged",
+      "preferred_size": "16 oz",
+      "purchase_unit": "jar",
+      "baseline_package_qty": 16
+    }
   },
   "ench": {
     "id": "ench",
@@ -347,7 +585,14 @@
     "package_price": 1.18,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/browse/food/great-value/976759_976794_3338831_7676332",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Red%20enchilada%20sauce"
+    "walmart_search": "https://www.walmart.com/search?q=Red%20enchilada%20sauce%2C%2010%20oz",
+    "retail": {
+      "search_name": "Red enchilada sauce",
+      "classification": "canned",
+      "preferred_size": "10 oz",
+      "purchase_unit": "can",
+      "baseline_package_qty": 10
+    }
   },
   "salsa": {
     "id": "salsa",
@@ -357,7 +602,14 @@
     "package_price": 2.25,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Hot%20salsa"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20hot%20tomato%20salsa%2C%2016%20oz",
+    "retail": {
+      "search_name": "Great Value hot tomato salsa",
+      "classification": "packaged",
+      "preferred_size": "16 oz",
+      "purchase_unit": "jar",
+      "baseline_package_qty": 16
+    }
   },
   "broth": {
     "id": "broth",
@@ -367,7 +619,14 @@
     "package_price": 1.5,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/cp/grocery/976759",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Chicken%20broth"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20chicken%20broth%2C%2032%20fl%20oz",
+    "retail": {
+      "search_name": "Great Value chicken broth",
+      "classification": "packaged",
+      "preferred_size": "32 fl oz",
+      "purchase_unit": "carton",
+      "baseline_package_qty": 32
+    }
   },
   "beefbroth": {
     "id": "beefbroth",
@@ -377,7 +636,14 @@
     "package_price": 1.5,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/cp/976759?redirect_query=groceries&search_redirect=true",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Beef%20broth"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20beef%20broth%2C%2032%20fl%20oz",
+    "retail": {
+      "search_name": "Great Value beef broth",
+      "classification": "packaged",
+      "preferred_size": "32 fl oz",
+      "purchase_unit": "carton",
+      "baseline_package_qty": 32
+    }
   },
   "oil": {
     "id": "oil",
@@ -387,7 +653,14 @@
     "package_price": 4.0,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Vegetable%20oil"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20vegetable%20oil%2C%2048%20fl%20oz",
+    "retail": {
+      "search_name": "Great Value vegetable oil",
+      "classification": "packaged",
+      "preferred_size": "48 fl oz",
+      "purchase_unit": "bottle",
+      "baseline_package_qty": 288
+    }
   },
   "salt": {
     "id": "salt",
@@ -397,7 +670,14 @@
     "package_price": 0.75,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Table%20salt"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20iodized%20table%20salt",
+    "retail": {
+      "search_name": "Great Value iodized table salt",
+      "classification": "seasoning",
+      "preferred_size": "",
+      "purchase_unit": "container",
+      "baseline_package_qty": 120
+    }
   },
   "blackpep": {
     "id": "blackpep",
@@ -407,7 +687,14 @@
     "package_price": 3.0,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Ground%20black%20pepper"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20ground%20black%20pepper",
+    "retail": {
+      "search_name": "Great Value ground black pepper",
+      "classification": "seasoning",
+      "preferred_size": "",
+      "purchase_unit": "container",
+      "baseline_package_qty": 48
+    }
   },
   "garlic": {
     "id": "garlic",
@@ -417,7 +704,14 @@
     "package_price": 1.25,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Garlic%20powder"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20garlic%20powder",
+    "retail": {
+      "search_name": "Great Value garlic powder",
+      "classification": "seasoning",
+      "preferred_size": "",
+      "purchase_unit": "container",
+      "baseline_package_qty": 40
+    }
   },
   "chili": {
     "id": "chili",
@@ -427,7 +721,14 @@
     "package_price": 1.25,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Chili%20powder"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20chili%20powder",
+    "retail": {
+      "search_name": "Great Value chili powder",
+      "classification": "seasoning",
+      "preferred_size": "",
+      "purchase_unit": "container",
+      "baseline_package_qty": 40
+    }
   },
   "cumin": {
     "id": "cumin",
@@ -437,7 +738,14 @@
     "package_price": 1.25,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Ground%20cumin"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20ground%20cumin",
+    "retail": {
+      "search_name": "Great Value ground cumin",
+      "classification": "seasoning",
+      "preferred_size": "",
+      "purchase_unit": "container",
+      "baseline_package_qty": 40
+    }
   },
   "italian": {
     "id": "italian",
@@ -447,7 +755,14 @@
     "package_price": 1.25,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Italian%20seasoning"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Italian%20seasoning",
+    "retail": {
+      "search_name": "Great Value Italian seasoning",
+      "classification": "seasoning",
+      "preferred_size": "",
+      "purchase_unit": "container",
+      "baseline_package_qty": 30
+    }
   },
   "cayenne": {
     "id": "cayenne",
@@ -457,7 +772,14 @@
     "package_price": 1.25,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Cayenne%20pepper"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20ground%20cayenne%20pepper",
+    "retail": {
+      "search_name": "Great Value ground cayenne pepper",
+      "classification": "seasoning",
+      "preferred_size": "",
+      "purchase_unit": "container",
+      "baseline_package_qty": 36
+    }
   },
   "flour": {
     "id": "flour",
@@ -467,7 +789,14 @@
     "package_price": 1.97,
     "price_basis": "Walmart online example",
     "source_url": "https://www.walmart.com/cp/great-value/3495493",
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20All-purpose%20flour"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20all-purpose%20flour%2C%205%20lb",
+    "retail": {
+      "search_name": "Great Value all-purpose flour",
+      "classification": "packaged",
+      "preferred_size": "5 lb",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 80
+    }
   },
   "soy": {
     "id": "soy",
@@ -477,7 +806,14 @@
     "package_price": 1.75,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Soy%20sauce"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20soy%20sauce%2C%2015%20fl%20oz",
+    "retail": {
+      "search_name": "Great Value soy sauce",
+      "classification": "packaged",
+      "preferred_size": "15 fl oz",
+      "purchase_unit": "bottle",
+      "baseline_package_qty": 15
+    }
   },
   "sugar": {
     "id": "sugar",
@@ -487,7 +823,14 @@
     "package_price": 3.0,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Granulated%20sugar"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20granulated%20sugar%2C%204%20lb",
+    "retail": {
+      "search_name": "Great Value granulated sugar",
+      "classification": "packaged",
+      "preferred_size": "4 lb",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 64
+    }
   },
   "ketchup": {
     "id": "ketchup",
@@ -497,7 +840,14 @@
     "package_price": 1.7,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Ketchup"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20ketchup%2C%2024%20oz",
+    "retail": {
+      "search_name": "Great Value ketchup",
+      "classification": "packaged",
+      "preferred_size": "24 oz",
+      "purchase_unit": "bottle",
+      "baseline_package_qty": 24
+    }
   },
   "bbq": {
     "id": "bbq",
@@ -507,7 +857,14 @@
     "package_price": 1.75,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20BBQ%20sauce"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20barbecue%20sauce%2C%2018%20oz",
+    "retail": {
+      "search_name": "Great Value barbecue sauce",
+      "classification": "packaged",
+      "preferred_size": "18 oz",
+      "purchase_unit": "bottle",
+      "baseline_package_qty": 18
+    }
   },
   "breadcrumbs": {
     "id": "breadcrumbs",
@@ -517,7 +874,14 @@
     "package_price": 1.75,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Plain%20breadcrumbs"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20plain%20bread%20crumbs%2C%2015%20oz",
+    "retail": {
+      "search_name": "Great Value plain bread crumbs",
+      "classification": "packaged",
+      "preferred_size": "15 oz",
+      "purchase_unit": "container",
+      "baseline_package_qty": 15
+    }
   },
   "biscuit": {
     "id": "biscuit",
@@ -527,7 +891,14 @@
     "package_price": 2.0,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Refrigerated%20biscuits"
+    "walmart_search": "https://www.walmart.com/search?q=Refrigerated%20canned%20biscuits%2C%208%20count",
+    "retail": {
+      "search_name": "Refrigerated canned biscuits",
+      "classification": "packaged",
+      "preferred_size": "8 count",
+      "purchase_unit": "can",
+      "baseline_package_qty": 8
+    }
   },
   "ranch": {
     "id": "ranch",
@@ -537,7 +908,14 @@
     "package_price": 2.0,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Ranch%20dressing"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20ranch%20dressing%2C%2016%20fl%20oz",
+    "retail": {
+      "search_name": "Great Value ranch dressing",
+      "classification": "packaged",
+      "preferred_size": "16 fl oz",
+      "purchase_unit": "bottle",
+      "baseline_package_qty": 16
+    }
   },
   "oats": {
     "id": "oats",
@@ -547,7 +925,14 @@
     "package_price": 4.0,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Old-fashioned%20oats"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20old%20fashioned%20oats%2C%2042%20oz",
+    "retail": {
+      "search_name": "Great Value old fashioned oats",
+      "classification": "packaged",
+      "preferred_size": "42 oz",
+      "purchase_unit": "container",
+      "baseline_package_qty": 42
+    }
   },
   "banana": {
     "id": "banana",
@@ -557,7 +942,14 @@
     "package_price": 0.3,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Bananas"
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20bananas",
+    "retail": {
+      "search_name": "Fresh bananas",
+      "classification": "produce",
+      "preferred_size": "",
+      "purchase_unit": "each",
+      "baseline_package_qty": 1
+    }
   },
   "pb": {
     "id": "pb",
@@ -567,7 +959,14 @@
     "package_price": 2.0,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Peanut%20butter"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20creamy%20peanut%20butter%2C%2016%20oz",
+    "retail": {
+      "search_name": "Great Value creamy peanut butter",
+      "classification": "packaged",
+      "preferred_size": "16 oz",
+      "purchase_unit": "jar",
+      "baseline_package_qty": 16
+    }
   },
   "jelly": {
     "id": "jelly",
@@ -577,7 +976,14 @@
     "package_price": 2.0,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Grape%20jelly"
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20grape%20jelly%2C%2018%20oz",
+    "retail": {
+      "search_name": "Great Value grape jelly",
+      "classification": "packaged",
+      "preferred_size": "18 oz",
+      "purchase_unit": "jar",
+      "baseline_package_qty": 18
+    }
   },
   "apple": {
     "id": "apple",
@@ -587,6 +993,1339 @@
     "package_price": 0.75,
     "price_basis": "Planning estimate",
     "source_url": null,
-    "walmart_search": "https://www.walmart.com/search?q=Apples"
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20Gala%20apples",
+    "retail": {
+      "search_name": "Fresh Gala apples",
+      "classification": "produce",
+      "preferred_size": "",
+      "purchase_unit": "each",
+      "baseline_package_qty": 1
+    }
+  },
+  "steak": {
+    "id": "steak",
+    "name": "Sirloin steak",
+    "unit": "oz",
+    "package_qty": 16.0,
+    "package_price": 9.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20boneless%20sirloin%20steak%2C%201%20lb",
+    "retail": {
+      "search_name": "Fresh boneless sirloin steak",
+      "classification": "meat",
+      "preferred_size": "1 lb",
+      "purchase_unit": "package",
+      "baseline_package_qty": 16.0
+    }
+  },
+  "chuck": {
+    "id": "chuck",
+    "name": "Beef chuck roast",
+    "unit": "oz",
+    "package_qty": 32.0,
+    "package_price": 13.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20boneless%20beef%20chuck%20roast%2C%202%20lb",
+    "retail": {
+      "search_name": "Fresh boneless beef chuck roast",
+      "classification": "meat",
+      "preferred_size": "2 lb",
+      "purchase_unit": "package",
+      "baseline_package_qty": 32.0
+    }
+  },
+  "porkshoulder": {
+    "id": "porkshoulder",
+    "name": "Pork shoulder roast",
+    "unit": "oz",
+    "package_qty": 48.0,
+    "package_price": 11.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20pork%20shoulder%20roast%2C%203%20lb",
+    "retail": {
+      "search_name": "Fresh pork shoulder roast",
+      "classification": "meat",
+      "preferred_size": "3 lb",
+      "purchase_unit": "package",
+      "baseline_package_qty": 48.0
+    }
+  },
+  "thigh": {
+    "id": "thigh",
+    "name": "Boneless skinless chicken thighs",
+    "unit": "oz",
+    "package_qty": 32.0,
+    "package_price": 6.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20boneless%20skinless%20chicken%20thighs%2C%202%20lb",
+    "retail": {
+      "search_name": "Fresh boneless skinless chicken thighs",
+      "classification": "meat",
+      "preferred_size": "2 lb",
+      "purchase_unit": "package",
+      "baseline_package_qty": 32.0
+    }
+  },
+  "bonechicken": {
+    "id": "bonechicken",
+    "name": "Bone-in chicken thighs",
+    "unit": "oz",
+    "package_qty": 48.0,
+    "package_price": 7.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20bone-in%20chicken%20thighs%2C%203%20lb",
+    "retail": {
+      "search_name": "Fresh bone-in chicken thighs",
+      "classification": "meat",
+      "preferred_size": "3 lb",
+      "purchase_unit": "package",
+      "baseline_package_qty": 48.0
+    }
+  },
+  "ribeye": {
+    "id": "ribeye",
+    "name": "Ribeye steak",
+    "unit": "oz",
+    "package_qty": 16.0,
+    "package_price": 15.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20boneless%20beef%20ribeye%20steak%2C%201%20lb",
+    "retail": {
+      "search_name": "Fresh boneless beef ribeye steak",
+      "classification": "meat",
+      "preferred_size": "1 lb",
+      "purchase_unit": "package",
+      "baseline_package_qty": 16.0
+    }
+  },
+  "strip": {
+    "id": "strip",
+    "name": "New York strip steak",
+    "unit": "oz",
+    "package_qty": 16.0,
+    "package_price": 12.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20New%20York%20strip%20steak%2C%201%20lb",
+    "retail": {
+      "search_name": "Fresh New York strip steak",
+      "classification": "meat",
+      "preferred_size": "1 lb",
+      "purchase_unit": "package",
+      "baseline_package_qty": 16.0
+    }
+  },
+  "brisket": {
+    "id": "brisket",
+    "name": "Beef brisket",
+    "unit": "oz",
+    "package_qty": 48.0,
+    "package_price": 18.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20beef%20brisket%20flat%2C%203%20lb",
+    "retail": {
+      "search_name": "Fresh beef brisket flat",
+      "classification": "meat",
+      "preferred_size": "3 lb",
+      "purchase_unit": "package",
+      "baseline_package_qty": 48.0
+    }
+  },
+  "babyback": {
+    "id": "babyback",
+    "name": "Baby back pork ribs",
+    "unit": "oz",
+    "package_qty": 32.0,
+    "package_price": 12.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20baby%20back%20pork%20ribs%2C%202%20lb",
+    "retail": {
+      "search_name": "Fresh baby back pork ribs",
+      "classification": "meat",
+      "preferred_size": "2 lb",
+      "purchase_unit": "package",
+      "baseline_package_qty": 32.0
+    }
+  },
+  "stlouis": {
+    "id": "stlouis",
+    "name": "St. Louis pork ribs",
+    "unit": "oz",
+    "package_qty": 48.0,
+    "package_price": 13.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20St%20Louis%20style%20pork%20ribs%2C%203%20lb",
+    "retail": {
+      "search_name": "Fresh St Louis style pork ribs",
+      "classification": "meat",
+      "preferred_size": "3 lb",
+      "purchase_unit": "package",
+      "baseline_package_qty": 48.0
+    }
+  },
+  "smokeds": {
+    "id": "smokeds",
+    "name": "Smoked sausage",
+    "unit": "oz",
+    "package_qty": 14.0,
+    "package_price": 3.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Smoked%20pork%20sausage%2C%2014%20oz",
+    "retail": {
+      "search_name": "Smoked pork sausage",
+      "classification": "meat",
+      "preferred_size": "14 oz",
+      "purchase_unit": "package",
+      "baseline_package_qty": 14.0
+    }
+  },
+  "brat": {
+    "id": "brat",
+    "name": "Bratwurst",
+    "unit": "oz",
+    "package_qty": 19.0,
+    "package_price": 5.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20pork%20bratwurst%2C%2019%20oz",
+    "retail": {
+      "search_name": "Fresh pork bratwurst",
+      "classification": "meat",
+      "preferred_size": "19 oz",
+      "purchase_unit": "package",
+      "baseline_package_qty": 19.0
+    }
+  },
+  "hotdog": {
+    "id": "hotdog",
+    "name": "Hot dogs",
+    "unit": "each",
+    "package_qty": 8.0,
+    "package_price": 2.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20beef%20or%20pork%20hot%20dogs%2C%208%20count",
+    "retail": {
+      "search_name": "Great Value beef or pork hot dogs",
+      "classification": "packaged",
+      "preferred_size": "8 count",
+      "purchase_unit": "package",
+      "baseline_package_qty": 8.0
+    }
+  },
+  "hotbun": {
+    "id": "hotbun",
+    "name": "Hot dog buns",
+    "unit": "each",
+    "package_qty": 8.0,
+    "package_price": 1.75,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20hot%20dog%20buns%2C%208%20count",
+    "retail": {
+      "search_name": "Great Value hot dog buns",
+      "classification": "bakery",
+      "preferred_size": "8 count",
+      "purchase_unit": "package",
+      "baseline_package_qty": 8.0
+    }
+  },
+  "ham": {
+    "id": "ham",
+    "name": "Sliced deli ham",
+    "unit": "oz",
+    "package_qty": 9.0,
+    "package_price": 3.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20sliced%20deli%20ham%2C%209%20oz",
+    "retail": {
+      "search_name": "Great Value sliced deli ham",
+      "classification": "packaged",
+      "preferred_size": "9 oz",
+      "purchase_unit": "package",
+      "baseline_package_qty": 9.0
+    }
+  },
+  "turkey": {
+    "id": "turkey",
+    "name": "Sliced deli turkey",
+    "unit": "oz",
+    "package_qty": 9.0,
+    "package_price": 3.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20sliced%20turkey%20breast%2C%209%20oz",
+    "retail": {
+      "search_name": "Great Value sliced turkey breast",
+      "classification": "packaged",
+      "preferred_size": "9 oz",
+      "purchase_unit": "package",
+      "baseline_package_qty": 9.0
+    }
+  },
+  "roastbeef": {
+    "id": "roastbeef",
+    "name": "Sliced roast beef",
+    "unit": "oz",
+    "package_qty": 7.0,
+    "package_price": 5.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Sliced%20deli%20roast%20beef%2C%207%20oz",
+    "retail": {
+      "search_name": "Sliced deli roast beef",
+      "classification": "packaged",
+      "preferred_size": "7 oz",
+      "purchase_unit": "package",
+      "baseline_package_qty": 7.0
+    }
+  },
+  "corned": {
+    "id": "corned",
+    "name": "Cooked sliced corned beef",
+    "unit": "oz",
+    "package_qty": 8.0,
+    "package_price": 5.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Sliced%20cooked%20corned%20beef%20deli%20meat%2C%208%20oz",
+    "retail": {
+      "search_name": "Sliced cooked corned beef deli meat",
+      "classification": "packaged",
+      "preferred_size": "8 oz",
+      "purchase_unit": "package",
+      "baseline_package_qty": 8.0
+    }
+  },
+  "cornedraw": {
+    "id": "cornedraw",
+    "name": "Corned beef brisket",
+    "unit": "oz",
+    "package_qty": 48.0,
+    "package_price": 15.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Uncooked%20corned%20beef%20brisket%2C%203%20lb",
+    "retail": {
+      "search_name": "Uncooked corned beef brisket",
+      "classification": "meat",
+      "preferred_size": "3 lb",
+      "purchase_unit": "package",
+      "baseline_package_qty": 48.0
+    }
+  },
+  "swiss": {
+    "id": "swiss",
+    "name": "Swiss cheese",
+    "unit": "oz",
+    "package_qty": 8.0,
+    "package_price": 2.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20Swiss%20cheese%20slices%2C%208%20oz",
+    "retail": {
+      "search_name": "Great Value Swiss cheese slices",
+      "classification": "packaged",
+      "preferred_size": "8 oz",
+      "purchase_unit": "package",
+      "baseline_package_qty": 8.0
+    }
+  },
+  "cheddar": {
+    "id": "cheddar",
+    "name": "Cheddar cheese",
+    "unit": "oz",
+    "package_qty": 8.0,
+    "package_price": 2.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20shredded%20cheddar%20cheese%2C%208%20oz",
+    "retail": {
+      "search_name": "Great Value shredded cheddar cheese",
+      "classification": "packaged",
+      "preferred_size": "8 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 8.0
+    }
+  },
+  "provolone": {
+    "id": "provolone",
+    "name": "Provolone cheese",
+    "unit": "oz",
+    "package_qty": 8.0,
+    "package_price": 2.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20provolone%20cheese%20slices%2C%208%20oz",
+    "retail": {
+      "search_name": "Great Value provolone cheese slices",
+      "classification": "packaged",
+      "preferred_size": "8 oz",
+      "purchase_unit": "package",
+      "baseline_package_qty": 8.0
+    }
+  },
+  "american": {
+    "id": "american",
+    "name": "American cheese slices",
+    "unit": "oz",
+    "package_qty": 12.0,
+    "package_price": 2.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20American%20cheese%20slices%2C%2012%20oz",
+    "retail": {
+      "search_name": "Great Value American cheese slices",
+      "classification": "packaged",
+      "preferred_size": "12 oz",
+      "purchase_unit": "package",
+      "baseline_package_qty": 12.0
+    }
+  },
+  "ricotta": {
+    "id": "ricotta",
+    "name": "Ricotta cheese",
+    "unit": "oz",
+    "package_qty": 15.0,
+    "package_price": 3.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20ricotta%20cheese%2C%2015%20oz",
+    "retail": {
+      "search_name": "Great Value ricotta cheese",
+      "classification": "packaged",
+      "preferred_size": "15 oz",
+      "purchase_unit": "tub",
+      "baseline_package_qty": 15.0
+    }
+  },
+  "cream": {
+    "id": "cream",
+    "name": "Heavy whipping cream",
+    "unit": "fl oz",
+    "package_qty": 16.0,
+    "package_price": 3.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20heavy%20whipping%20cream%2C%2016%20fl%20oz",
+    "retail": {
+      "search_name": "Great Value heavy whipping cream",
+      "classification": "packaged",
+      "preferred_size": "16 fl oz",
+      "purchase_unit": "carton",
+      "baseline_package_qty": 16.0
+    }
+  },
+  "corn_tortilla": {
+    "id": "corn_tortilla",
+    "name": "Corn tortillas",
+    "unit": "each",
+    "package_qty": 30.0,
+    "package_price": 2.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Corn%20tortillas%2C%2030%20count",
+    "retail": {
+      "search_name": "Corn tortillas",
+      "classification": "packaged",
+      "preferred_size": "30 count",
+      "purchase_unit": "package",
+      "baseline_package_qty": 30.0
+    }
+  },
+  "fettuccine": {
+    "id": "fettuccine",
+    "name": "Dry fettuccine",
+    "unit": "oz",
+    "package_qty": 16.0,
+    "package_price": 1.6,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20fettuccine%20pasta%2C%2016%20oz",
+    "retail": {
+      "search_name": "Great Value fettuccine pasta",
+      "classification": "packaged",
+      "preferred_size": "16 oz",
+      "purchase_unit": "box",
+      "baseline_package_qty": 16.0
+    }
+  },
+  "lasagna": {
+    "id": "lasagna",
+    "name": "Dry lasagna noodles",
+    "unit": "oz",
+    "package_qty": 16.0,
+    "package_price": 2.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20lasagna%20noodles%2C%2016%20oz",
+    "retail": {
+      "search_name": "Great Value lasagna noodles",
+      "classification": "packaged",
+      "preferred_size": "16 oz",
+      "purchase_unit": "box",
+      "baseline_package_qty": 16.0
+    }
+  },
+  "shells": {
+    "id": "shells",
+    "name": "Jumbo pasta shells",
+    "unit": "oz",
+    "package_qty": 12.0,
+    "package_price": 2.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Jumbo%20pasta%20shells%2C%2012%20oz",
+    "retail": {
+      "search_name": "Jumbo pasta shells",
+      "classification": "packaged",
+      "preferred_size": "12 oz",
+      "purchase_unit": "box",
+      "baseline_package_qty": 12.0
+    }
+  },
+  "raviolic": {
+    "id": "raviolic",
+    "name": "Frozen cheese ravioli",
+    "unit": "oz",
+    "package_qty": 25.0,
+    "package_price": 3.8,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Frozen%20cheese%20ravioli%2C%2025%20oz",
+    "retail": {
+      "search_name": "Frozen cheese ravioli",
+      "classification": "frozen",
+      "preferred_size": "25 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 25.0
+    }
+  },
+  "raviolib": {
+    "id": "raviolib",
+    "name": "Frozen beef ravioli",
+    "unit": "oz",
+    "package_qty": 25.0,
+    "package_price": 4.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Frozen%20beef%20ravioli%2C%2025%20oz",
+    "retail": {
+      "search_name": "Frozen beef ravioli",
+      "classification": "frozen",
+      "preferred_size": "25 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 25.0
+    }
+  },
+  "tortellini": {
+    "id": "tortellini",
+    "name": "Cheese tortellini",
+    "unit": "oz",
+    "package_qty": 19.0,
+    "package_price": 4.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Frozen%20cheese%20tortellini%2C%2019%20oz",
+    "retail": {
+      "search_name": "Frozen cheese tortellini",
+      "classification": "frozen",
+      "preferred_size": "19 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 19.0
+    }
+  },
+  "pizza": {
+    "id": "pizza",
+    "name": "Refrigerated pizza dough",
+    "unit": "oz",
+    "package_qty": 13.8,
+    "package_price": 2.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Refrigerated%20pizza%20dough%2C%2013.8%20oz",
+    "retail": {
+      "search_name": "Refrigerated pizza dough",
+      "classification": "packaged",
+      "preferred_size": "13.8 oz",
+      "purchase_unit": "package",
+      "baseline_package_qty": 13.8
+    }
+  },
+  "pepperoni": {
+    "id": "pepperoni",
+    "name": "Sliced pepperoni",
+    "unit": "oz",
+    "package_qty": 6.0,
+    "package_price": 2.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20sliced%20pepperoni%2C%206%20oz",
+    "retail": {
+      "search_name": "Great Value sliced pepperoni",
+      "classification": "packaged",
+      "preferred_size": "6 oz",
+      "purchase_unit": "package",
+      "baseline_package_qty": 6.0
+    }
+  },
+  "hoagie": {
+    "id": "hoagie",
+    "name": "Hoagie rolls",
+    "unit": "each",
+    "package_qty": 6.0,
+    "package_price": 3.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Soft%20hoagie%20sandwich%20rolls%2C%206%20count",
+    "retail": {
+      "search_name": "Soft hoagie sandwich rolls",
+      "classification": "bakery",
+      "preferred_size": "6 count",
+      "purchase_unit": "package",
+      "baseline_package_qty": 6.0
+    }
+  },
+  "rye": {
+    "id": "rye",
+    "name": "Rye sandwich bread",
+    "unit": "slice",
+    "package_qty": 16.0,
+    "package_price": 3.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Sliced%20rye%20bread%2C%2016%20oz",
+    "retail": {
+      "search_name": "Sliced rye bread",
+      "classification": "bakery",
+      "preferred_size": "16 oz",
+      "purchase_unit": "loaf",
+      "baseline_package_qty": 16.0
+    }
+  },
+  "piecrust": {
+    "id": "piecrust",
+    "name": "Refrigerated pie crusts",
+    "unit": "each",
+    "package_qty": 2.0,
+    "package_price": 3.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Refrigerated%20pie%20crusts%2C%202%20count",
+    "retail": {
+      "search_name": "Refrigerated pie crusts",
+      "classification": "packaged",
+      "preferred_size": "2 count",
+      "purchase_unit": "package",
+      "baseline_package_qty": 2.0
+    }
+  },
+  "tater": {
+    "id": "tater",
+    "name": "Frozen tater tots",
+    "unit": "oz",
+    "package_qty": 32.0,
+    "package_price": 3.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20frozen%20tater%20tots%2C%2032%20oz",
+    "retail": {
+      "search_name": "Great Value frozen tater tots",
+      "classification": "frozen",
+      "preferred_size": "32 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 32.0
+    }
+  },
+  "hash": {
+    "id": "hash",
+    "name": "Frozen diced hash brown potatoes",
+    "unit": "oz",
+    "package_qty": 32.0,
+    "package_price": 3.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20frozen%20diced%20hash%20brown%20potatoes%2C%2032%20oz",
+    "retail": {
+      "search_name": "Great Value frozen diced hash brown potatoes",
+      "classification": "frozen",
+      "preferred_size": "32 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 32.0
+    }
+  },
+  "kidney": {
+    "id": "kidney",
+    "name": "Canned red kidney beans",
+    "unit": "oz",
+    "package_qty": 15.5,
+    "package_price": 1.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20canned%20red%20kidney%20beans%2C%2015.5%20oz",
+    "retail": {
+      "search_name": "Great Value canned red kidney beans",
+      "classification": "canned",
+      "preferred_size": "15.5 oz",
+      "purchase_unit": "can",
+      "baseline_package_qty": 15.5
+    }
+  },
+  "paste": {
+    "id": "paste",
+    "name": "Tomato paste",
+    "unit": "oz",
+    "package_qty": 6.0,
+    "package_price": 0.9,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20tomato%20paste%2C%206%20oz",
+    "retail": {
+      "search_name": "Great Value tomato paste",
+      "classification": "canned",
+      "preferred_size": "6 oz",
+      "purchase_unit": "can",
+      "baseline_package_qty": 6.0
+    }
+  },
+  "crushed": {
+    "id": "crushed",
+    "name": "Canned crushed tomatoes",
+    "unit": "oz",
+    "package_qty": 28.0,
+    "package_price": 1.8,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20crushed%20tomatoes%2C%2028%20oz",
+    "retail": {
+      "search_name": "Great Value crushed tomatoes",
+      "classification": "canned",
+      "preferred_size": "28 oz",
+      "purchase_unit": "can",
+      "baseline_package_qty": 28.0
+    }
+  },
+  "fresh_tomato": {
+    "id": "fresh_tomato",
+    "name": "Fresh tomatoes",
+    "unit": "oz",
+    "package_qty": 16.0,
+    "package_price": 2.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20Roma%20tomatoes",
+    "retail": {
+      "search_name": "Fresh Roma tomatoes",
+      "classification": "produce",
+      "preferred_size": "",
+      "purchase_unit": "lb",
+      "baseline_package_qty": 16.0
+    }
+  },
+  "lime": {
+    "id": "lime",
+    "name": "Fresh limes",
+    "unit": "each",
+    "package_qty": 1.0,
+    "package_price": 0.45,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20limes",
+    "retail": {
+      "search_name": "Fresh limes",
+      "classification": "produce",
+      "preferred_size": "",
+      "purchase_unit": "each",
+      "baseline_package_qty": 1.0
+    }
+  },
+  "lemon": {
+    "id": "lemon",
+    "name": "Fresh lemons",
+    "unit": "each",
+    "package_qty": 1.0,
+    "package_price": 0.65,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20lemons",
+    "retail": {
+      "search_name": "Fresh lemons",
+      "classification": "produce",
+      "preferred_size": "",
+      "purchase_unit": "each",
+      "baseline_package_qty": 1.0
+    }
+  },
+  "poblano": {
+    "id": "poblano",
+    "name": "Fresh poblano peppers",
+    "unit": "each",
+    "package_qty": 1.0,
+    "package_price": 1.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20poblano%20peppers",
+    "retail": {
+      "search_name": "Fresh poblano peppers",
+      "classification": "produce",
+      "preferred_size": "",
+      "purchase_unit": "each",
+      "baseline_package_qty": 1.0
+    }
+  },
+  "verde": {
+    "id": "verde",
+    "name": "Green enchilada sauce",
+    "unit": "oz",
+    "package_qty": 10.0,
+    "package_price": 1.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Green%20enchilada%20sauce%2C%2010%20oz",
+    "retail": {
+      "search_name": "Green enchilada sauce",
+      "classification": "canned",
+      "preferred_size": "10 oz",
+      "purchase_unit": "can",
+      "baseline_package_qty": 10.0
+    }
+  },
+  "guajillo": {
+    "id": "guajillo",
+    "name": "Dried guajillo chiles",
+    "unit": "oz",
+    "package_qty": 3.0,
+    "package_price": 3.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Dried%20guajillo%20chili%20peppers%2C%203%20oz",
+    "retail": {
+      "search_name": "Dried guajillo chili peppers",
+      "classification": "packaged",
+      "preferred_size": "3 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 3.0
+    }
+  },
+  "ancho": {
+    "id": "ancho",
+    "name": "Dried ancho chiles",
+    "unit": "oz",
+    "package_qty": 3.0,
+    "package_price": 3.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Dried%20ancho%20chili%20peppers%2C%203%20oz",
+    "retail": {
+      "search_name": "Dried ancho chili peppers",
+      "classification": "packaged",
+      "preferred_size": "3 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 3.0
+    }
+  },
+  "pineapple": {
+    "id": "pineapple",
+    "name": "Canned pineapple chunks in juice",
+    "unit": "oz",
+    "package_qty": 20.0,
+    "package_price": 2.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20canned%20pineapple%20chunks%20in%20juice%2C%2020%20oz",
+    "retail": {
+      "search_name": "Great Value canned pineapple chunks in juice",
+      "classification": "canned",
+      "preferred_size": "20 oz",
+      "purchase_unit": "can",
+      "baseline_package_qty": 20.0
+    }
+  },
+  "masa": {
+    "id": "masa",
+    "name": "Masa harina",
+    "unit": "oz",
+    "package_qty": 64.0,
+    "package_price": 4.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Corn%20masa%20harina%20flour%2C%204%20lb",
+    "retail": {
+      "search_name": "Corn masa harina flour",
+      "classification": "packaged",
+      "preferred_size": "4 lb",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 64.0
+    }
+  },
+  "husks": {
+    "id": "husks",
+    "name": "Dried corn husks",
+    "unit": "oz",
+    "package_qty": 8.0,
+    "package_price": 4.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Dried%20corn%20husks%20for%20tamales%2C%208%20oz",
+    "retail": {
+      "search_name": "Dried corn husks for tamales",
+      "classification": "packaged",
+      "preferred_size": "8 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 8.0
+    }
+  },
+  "mayo": {
+    "id": "mayo",
+    "name": "Real mayonnaise",
+    "unit": "oz",
+    "package_qty": 30.0,
+    "package_price": 3.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20real%20mayonnaise%2C%2030%20oz",
+    "retail": {
+      "search_name": "Great Value real mayonnaise",
+      "classification": "packaged",
+      "preferred_size": "30 oz",
+      "purchase_unit": "jar",
+      "baseline_package_qty": 30.0
+    }
+  },
+  "mustard": {
+    "id": "mustard",
+    "name": "Yellow mustard",
+    "unit": "oz",
+    "package_qty": 14.0,
+    "package_price": 1.3,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20yellow%20mustard%2C%2014%20oz",
+    "retail": {
+      "search_name": "Great Value yellow mustard",
+      "classification": "packaged",
+      "preferred_size": "14 oz",
+      "purchase_unit": "bottle",
+      "baseline_package_qty": 14.0
+    }
+  },
+  "hot_sauce": {
+    "id": "hot_sauce",
+    "name": "Hot pepper sauce",
+    "unit": "fl oz",
+    "package_qty": 5.0,
+    "package_price": 1.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Hot%20pepper%20sauce%2C%205%20fl%20oz",
+    "retail": {
+      "search_name": "Hot pepper sauce",
+      "classification": "packaged",
+      "preferred_size": "5 fl oz",
+      "purchase_unit": "bottle",
+      "baseline_package_qty": 5.0
+    }
+  },
+  "orangejuice": {
+    "id": "orangejuice",
+    "name": "Orange juice",
+    "unit": "fl oz",
+    "package_qty": 52.0,
+    "package_price": 3.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20orange%20juice%2C%2052%20fl%20oz",
+    "retail": {
+      "search_name": "Great Value orange juice",
+      "classification": "packaged",
+      "preferred_size": "52 fl oz",
+      "purchase_unit": "bottle",
+      "baseline_package_qty": 52.0
+    }
+  },
+  "cornstarch": {
+    "id": "cornstarch",
+    "name": "Cornstarch",
+    "unit": "oz",
+    "package_qty": 16.0,
+    "package_price": 1.8,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20cornstarch%2C%2016%20oz",
+    "retail": {
+      "search_name": "Great Value cornstarch",
+      "classification": "packaged",
+      "preferred_size": "16 oz",
+      "purchase_unit": "box",
+      "baseline_package_qty": 16.0
+    }
+  },
+  "ginger": {
+    "id": "ginger",
+    "name": "Ground ginger",
+    "unit": "tsp",
+    "package_qty": 35.0,
+    "package_price": 2.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Ground%20ginger%20spice",
+    "retail": {
+      "search_name": "Ground ginger spice",
+      "classification": "seasoning",
+      "preferred_size": "",
+      "purchase_unit": "container",
+      "baseline_package_qty": 35.0
+    }
+  },
+  "sesame": {
+    "id": "sesame",
+    "name": "Sesame seeds",
+    "unit": "tsp",
+    "package_qty": 30.0,
+    "package_price": 2.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Sesame%20seeds%20seasoning",
+    "retail": {
+      "search_name": "Sesame seeds seasoning",
+      "classification": "seasoning",
+      "preferred_size": "",
+      "purchase_unit": "container",
+      "baseline_package_qty": 30.0
+    }
+  },
+  "sesameoil": {
+    "id": "sesameoil",
+    "name": "Toasted sesame oil",
+    "unit": "tsp",
+    "package_qty": 30.0,
+    "package_price": 3.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Toasted%20sesame%20oil%2C%205%20fl%20oz",
+    "retail": {
+      "search_name": "Toasted sesame oil",
+      "classification": "packaged",
+      "preferred_size": "5 fl oz",
+      "purchase_unit": "bottle",
+      "baseline_package_qty": 30.0
+    }
+  },
+  "brown_sugar": {
+    "id": "brown_sugar",
+    "name": "Brown sugar",
+    "unit": "oz",
+    "package_qty": 32.0,
+    "package_price": 2.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20light%20brown%20sugar%2C%202%20lb",
+    "retail": {
+      "search_name": "Great Value light brown sugar",
+      "classification": "packaged",
+      "preferred_size": "2 lb",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 32.0
+    }
+  },
+  "honey": {
+    "id": "honey",
+    "name": "Honey",
+    "unit": "oz",
+    "package_qty": 12.0,
+    "package_price": 3.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20honey%2C%2012%20oz",
+    "retail": {
+      "search_name": "Great Value honey",
+      "classification": "packaged",
+      "preferred_size": "12 oz",
+      "purchase_unit": "bottle",
+      "baseline_package_qty": 12.0
+    }
+  },
+  "panko": {
+    "id": "panko",
+    "name": "Panko breadcrumbs",
+    "unit": "oz",
+    "package_qty": 8.0,
+    "package_price": 2.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20panko%20bread%20crumbs%2C%208%20oz",
+    "retail": {
+      "search_name": "Great Value panko bread crumbs",
+      "classification": "packaged",
+      "preferred_size": "8 oz",
+      "purchase_unit": "box",
+      "baseline_package_qty": 8.0
+    }
+  },
+  "wonton": {
+    "id": "wonton",
+    "name": "Potsticker wrappers",
+    "unit": "each",
+    "package_qty": 30.0,
+    "package_price": 3.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Round%20dumpling%20wrappers%2C%2030%20count",
+    "retail": {
+      "search_name": "Round dumpling wrappers",
+      "classification": "packaged",
+      "preferred_size": "30 count",
+      "purchase_unit": "package",
+      "baseline_package_qty": 30.0
+    }
+  },
+  "paprika": {
+    "id": "paprika",
+    "name": "Paprika",
+    "unit": "tsp",
+    "package_qty": 35.0,
+    "package_price": 1.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20ground%20paprika",
+    "retail": {
+      "search_name": "Great Value ground paprika",
+      "classification": "seasoning",
+      "preferred_size": "",
+      "purchase_unit": "container",
+      "baseline_package_qty": 35.0
+    }
+  },
+  "smokedpap": {
+    "id": "smokedpap",
+    "name": "Smoked paprika",
+    "unit": "tsp",
+    "package_qty": 35.0,
+    "package_price": 2.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Smoked%20paprika%20spice",
+    "retail": {
+      "search_name": "Smoked paprika spice",
+      "classification": "seasoning",
+      "preferred_size": "",
+      "purchase_unit": "container",
+      "baseline_package_qty": 35.0
+    }
+  },
+  "oregano": {
+    "id": "oregano",
+    "name": "Dried oregano",
+    "unit": "tsp",
+    "package_qty": 25.0,
+    "package_price": 1.3,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20dried%20oregano",
+    "retail": {
+      "search_name": "Great Value dried oregano",
+      "classification": "seasoning",
+      "preferred_size": "",
+      "purchase_unit": "container",
+      "baseline_package_qty": 25.0
+    }
+  },
+  "thyme": {
+    "id": "thyme",
+    "name": "Dried thyme",
+    "unit": "tsp",
+    "package_qty": 25.0,
+    "package_price": 1.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20dried%20thyme",
+    "retail": {
+      "search_name": "Great Value dried thyme",
+      "classification": "seasoning",
+      "preferred_size": "",
+      "purchase_unit": "container",
+      "baseline_package_qty": 25.0
+    }
+  },
+  "cinnamon": {
+    "id": "cinnamon",
+    "name": "Ground cinnamon",
+    "unit": "tsp",
+    "package_qty": 40.0,
+    "package_price": 1.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20ground%20cinnamon",
+    "retail": {
+      "search_name": "Great Value ground cinnamon",
+      "classification": "seasoning",
+      "preferred_size": "",
+      "purchase_unit": "container",
+      "baseline_package_qty": 40.0
+    }
+  },
+  "bakingpowder": {
+    "id": "bakingpowder",
+    "name": "Baking powder",
+    "unit": "tsp",
+    "package_qty": 50.0,
+    "package_price": 2.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20baking%20powder",
+    "retail": {
+      "search_name": "Great Value baking powder",
+      "classification": "seasoning",
+      "preferred_size": "",
+      "purchase_unit": "container",
+      "baseline_package_qty": 50.0
+    }
+  },
+  "vanilla": {
+    "id": "vanilla",
+    "name": "Vanilla extract",
+    "unit": "tsp",
+    "package_qty": 12.0,
+    "package_price": 3.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Vanilla%20extract%2C%202%20fl%20oz",
+    "retail": {
+      "search_name": "Vanilla extract",
+      "classification": "packaged",
+      "preferred_size": "2 fl oz",
+      "purchase_unit": "bottle",
+      "baseline_package_qty": 12.0
+    }
+  },
+  "syrup": {
+    "id": "syrup",
+    "name": "Pancake syrup",
+    "unit": "fl oz",
+    "package_qty": 24.0,
+    "package_price": 2.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20pancake%20syrup%2C%2024%20fl%20oz",
+    "retail": {
+      "search_name": "Great Value pancake syrup",
+      "classification": "packaged",
+      "preferred_size": "24 fl oz",
+      "purchase_unit": "bottle",
+      "baseline_package_qty": 24.0
+    }
+  },
+  "chocchips": {
+    "id": "chocchips",
+    "name": "Semisweet chocolate chips",
+    "unit": "oz",
+    "package_qty": 12.0,
+    "package_price": 3.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20semisweet%20chocolate%20chips%2C%2012%20oz",
+    "retail": {
+      "search_name": "Great Value semisweet chocolate chips",
+      "classification": "packaged",
+      "preferred_size": "12 oz",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 12.0
+    }
+  },
+  "rolls": {
+    "id": "rolls",
+    "name": "Refrigerated cinnamon rolls",
+    "unit": "each",
+    "package_qty": 8.0,
+    "package_price": 3.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Refrigerated%20cinnamon%20rolls%20with%20icing%2C%208%20count",
+    "retail": {
+      "search_name": "Refrigerated cinnamon rolls with icing",
+      "classification": "packaged",
+      "preferred_size": "8 count",
+      "purchase_unit": "can",
+      "baseline_package_qty": 8.0
+    }
+  },
+  "pancakemix": {
+    "id": "pancakemix",
+    "name": "Complete pancake mix",
+    "unit": "oz",
+    "package_qty": 32.0,
+    "package_price": 2.5,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20complete%20pancake%20and%20waffle%20mix%2C%2032%20oz",
+    "retail": {
+      "search_name": "Great Value complete pancake and waffle mix",
+      "classification": "packaged",
+      "preferred_size": "32 oz",
+      "purchase_unit": "box",
+      "baseline_package_qty": 32.0
+    }
+  },
+  "frenchbread": {
+    "id": "frenchbread",
+    "name": "French bread loaf",
+    "unit": "oz",
+    "package_qty": 14.0,
+    "package_price": 2.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20French%20bread%20loaf%2C%2014%20oz",
+    "retail": {
+      "search_name": "Fresh French bread loaf",
+      "classification": "bakery",
+      "preferred_size": "14 oz",
+      "purchase_unit": "loaf",
+      "baseline_package_qty": 14.0
+    }
+  },
+  "cilantro": {
+    "id": "cilantro",
+    "name": "Fresh cilantro",
+    "unit": "oz",
+    "package_qty": 2.0,
+    "package_price": 1.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20cilantro%20bunch",
+    "retail": {
+      "search_name": "Fresh cilantro bunch",
+      "classification": "produce",
+      "preferred_size": "",
+      "purchase_unit": "bunch",
+      "baseline_package_qty": 2.0
+    }
+  },
+  "scallion": {
+    "id": "scallion",
+    "name": "Fresh green onions",
+    "unit": "oz",
+    "package_qty": 4.0,
+    "package_price": 1.0,
+    "price_basis": "Planning estimate (not live store price)",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20green%20onions%20bunch",
+    "retail": {
+      "search_name": "Fresh green onions bunch",
+      "classification": "produce",
+      "preferred_size": "",
+      "purchase_unit": "bunch",
+      "baseline_package_qty": 4.0
+    }
   }
 }

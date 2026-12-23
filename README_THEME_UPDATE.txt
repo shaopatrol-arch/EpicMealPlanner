@@ -1,0 +1,1 @@
+Visual-only theme update package based on working 3.1.5 logic. app.js, recipes.json, and ingredients.json are unchanged from the working build. Upload/replace these files at the repo root.

@@ -2327,5 +2327,149 @@
       "purchase_unit": "bunch",
       "baseline_package_qty": 4.0
     }
+  },
+  "grapes": {
+    "name": "Seedless grapes",
+    "unit": "oz",
+    "package_qty": 32,
+    "package_price": 4.0,
+    "price_basis": "Planning estimate; verify local Walmart price",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20seedless%20grapes%20",
+    "retail": {
+      "search_name": "Fresh seedless grapes",
+      "classification": "produce",
+      "preferred_size": "",
+      "purchase_unit": "bag",
+      "baseline_package_qty": 32
+    }
+  },
+  "orange": {
+    "name": "Oranges",
+    "unit": "each",
+    "package_qty": 1,
+    "package_price": 0.8,
+    "price_basis": "Planning estimate; verify local Walmart price",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Fresh%20oranges%20",
+    "retail": {
+      "search_name": "Fresh oranges",
+      "classification": "produce",
+      "preferred_size": "",
+      "purchase_unit": "each",
+      "baseline_package_qty": 1
+    }
+  },
+  "yogurt": {
+    "name": "Vanilla yogurt cups",
+    "unit": "each",
+    "package_qty": 4,
+    "package_price": 2.7,
+    "price_basis": "Planning estimate; verify local Walmart price",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20vanilla%20yogurt%20cups%204%20count",
+    "retail": {
+      "search_name": "Great Value vanilla yogurt cups",
+      "classification": "packaged",
+      "preferred_size": "4 count",
+      "purchase_unit": "package",
+      "baseline_package_qty": 4
+    }
+  },
+  "stringcheese": {
+    "name": "Mozzarella string cheese",
+    "unit": "each",
+    "package_qty": 12,
+    "package_price": 3.5,
+    "price_basis": "Planning estimate; verify local Walmart price",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20mozzarella%20string%20cheese%2012%20count",
+    "retail": {
+      "search_name": "Great Value mozzarella string cheese",
+      "classification": "packaged",
+      "preferred_size": "12 count",
+      "purchase_unit": "package",
+      "baseline_package_qty": 12
+    }
+  },
+  "crackers": {
+    "name": "Plain buttery crackers",
+    "unit": "oz",
+    "package_qty": 13.7,
+    "package_price": 2.5,
+    "price_basis": "Planning estimate; verify local Walmart price",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20original%20buttery%20round%20crackers%2013.7%20oz",
+    "retail": {
+      "search_name": "Great Value original buttery round crackers",
+      "classification": "packaged",
+      "preferred_size": "13.7 oz",
+      "purchase_unit": "package",
+      "baseline_package_qty": 13.7
+    }
+  },
+  "popcorn": {
+    "name": "Plain microwave popcorn bags",
+    "unit": "each",
+    "package_qty": 3,
+    "package_price": 2.0,
+    "price_basis": "Planning estimate; verify local Walmart price",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20butter%20microwave%20popcorn%203%20count",
+    "retail": {
+      "search_name": "Great Value butter microwave popcorn",
+      "classification": "packaged",
+      "preferred_size": "3 count",
+      "purchase_unit": "box",
+      "baseline_package_qty": 3
+    }
+  },
+  "pretzels": {
+    "name": "Pretzel twists",
+    "unit": "oz",
+    "package_qty": 16,
+    "package_price": 2.5,
+    "price_basis": "Planning estimate; verify local Walmart price",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20mini%20pretzel%20twists%2016%20oz",
+    "retail": {
+      "search_name": "Great Value mini pretzel twists",
+      "classification": "packaged",
+      "preferred_size": "16 oz",
+      "purchase_unit": "package",
+      "baseline_package_qty": 16
+    }
+  },
+  "pudding": {
+    "name": "Chocolate pudding cups",
+    "unit": "each",
+    "package_qty": 4,
+    "package_price": 1.5,
+    "price_basis": "Planning estimate; verify local Walmart price",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20chocolate%20pudding%20cups%204%20count",
+    "retail": {
+      "search_name": "Great Value chocolate pudding cups",
+      "classification": "packaged",
+      "preferred_size": "4 count",
+      "purchase_unit": "package",
+      "baseline_package_qty": 4
+    }
+  },
+  "cereal": {
+    "name": "Toasted oat cereal",
+    "unit": "oz",
+    "package_qty": 18,
+    "package_price": 3.0,
+    "price_basis": "Planning estimate; verify local Walmart price",
+    "source_url": null,
+    "walmart_search": "https://www.walmart.com/search?q=Great%20Value%20toasted%20oat%20cereal%2018%20oz",
+    "retail": {
+      "search_name": "Great Value toasted oat cereal",
+      "classification": "packaged",
+      "preferred_size": "18 oz",
+      "purchase_unit": "package",
+      "baseline_package_qty": 18
+    }
   }
 }
